@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { ChevronLeft, ChevronRight, CheckCircle2, BookOpen, RefreshCw, ClipboardList, Flag } from 'lucide-react';
 import { useAppState } from '@/lib/context';
-import { StudyTask, Level } from '@/types';
+import { StudyTask, TopicId } from '@/types';
 import { getMonthDays, formatDate, isToday } from '@/lib/utils';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
@@ -15,7 +15,7 @@ const TYPE_STYLES = {
   exam_deadline: { bg: 'bg-red-50 text-red-700 border-red-200',      dot: 'bg-red-500',    icon: <Flag size={11} /> },
 };
 
-interface Props { level: Level }
+interface Props { level: TopicId }
 
 export function CalendarView({ level }: Props) {
   const { state, dispatch } = useAppState();

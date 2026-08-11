@@ -8,78 +8,107 @@ import { Progress } from '@/components/ui/progress';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
+import { ChapterReaderModal } from './ChapterReaderModal';
 
 interface Props { syllabus: Syllabus }
 
-function ChapterCard({ chapter, completed, onToggle }: {
+function ChapterCard({ chapter, topicId, completed, onToggle }: {
   chapter: Chapter;
+  topicId: string;
   completed: boolean;
   onToggle: () => void;
 }) {
   const [expanded, setExpanded] = useState(false);
+  const [showReader, setShowReader] = useState(false);
 
   return (
-    <Card className={cn('transition-all', completed && 'border-emerald-200 bg-emerald-50/40')}>
-      <CardHeader className="p-4">
-        <div className="flex items-start gap-3">
-          <button onClick={onToggle} className="mt-0.5 shrink-0">
-            {completed
-              ? <CheckCircle2 size={20} className="text-emerald-500" />
-              : <Circle size={20} className="text-slate-300 hover:text-slate-500 transition-colors" />}
-          </button>
-          <div className="flex-1 min-w-0">
-            <div className="flex items-center justify-between gap-2 flex-wrap">
-              <CardTitle className={cn('text-sm', completed && 'line-through text-slate-400')}>
-                {chapter.title}
-              </CardTitle>
-              <div className="flex items-center gap-1.5 shrink-0">
-                <Badge variant="secondary" className="text-[10px]">
-                  pp. {chapter.pageStart}–{chapter.pageEnd}
-                </Badge>
-                <Badge variant={completed ? 'success' : 'outline'} className="text-[10px]">
-                  {completed ? 'Done' : `~${chapter.estimatedMinutes}min`}
-                </Badge>
+    <>
+      <Card className={cn('transition-all', completed && 'border-emerald-200 bg-emerald-50/40')}>
+        <CardHeader className="p-4">
+          <div className="flex items-start gap-3">
+            <button onClick={onToggle} className="mt-0.5 shrink-0">
+              {completed
+                ? <CheckCircle2 size={20} className="text-emerald-500" />
+                : <Circle size={20} className="text-slate-300 hover:text-slate-500 transition-colors" />}
+            </button>
+            <div className="flex-1 min-w-0">
+              <div className="flex items-center justify-between gap-2 flex-wrap">
+                <button
+                  onClick={() => setShowReader(true)}
+                  className={cn(
+                    'text-sm font-medium text-left hover:text-sky-700 transition-colors',
+                    completed ? 'line-through text-slate-400' : 'text-slate-900'
+                  )}
+                >
+                  {chapter.title}
+                </button>
+                <div className="flex items-center gap-1.5 shrink-0">
+                  <Badge variant="secondary" className="text-[10px]">
+                    pp. {chapter.pageStart}–{chapter.pageEnd}
+                  </Badge>
+                  <Badge variant={completed ? 'success' : 'outline'} className="text-[10px]">
+                    {completed ? 'Done' : `~${chapter.estimatedMinutes}min`}
+                  </Badge>
+                </div>
               </div>
             </div>
+            <button
+              onClick={() => setExpanded(e => !e)}
+              className="shrink-0 text-slate-400 hover:text-slate-700 transition-colors"
+            >
+              {expanded ? <ChevronDown size={16} /> : <ChevronRight size={16} />}
+            </button>
           </div>
-          <button
-            onClick={() => setExpanded(e => !e)}
-            className="shrink-0 text-slate-400 hover:text-slate-700 transition-colors"
-          >
-            {expanded ? <ChevronDown size={16} /> : <ChevronRight size={16} />}
-          </button>
-        </div>
-      </CardHeader>
+        </CardHeader>
 
-      {expanded && (
-        <CardContent className="pt-0 pl-11">
-          <div className="space-y-3">
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Topics Covered</p>
-              <ul className="space-y-1">
-                {chapter.topics.map((topic, i) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-slate-600">
-                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-blue-400 shrink-0" />
-                    {topic}
-                  </li>
-                ))}
-              </ul>
+        {expanded && (
+          <CardContent className="pt-0 pl-11">
+            <div className="space-y-3">
+              {chapter.topics.length > 0 && (
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Topics Covered</p>
+                  <ul className="space-y-1">
+                    {chapter.topics.map((topic, i) => (
+                      <li key={i} className="flex items-start gap-2 text-sm text-slate-600">
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-blue-400 shrink-0" />
+                        {topic}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {chapter.keyTerms.length > 0 && (
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Key Terms</p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {chapter.keyTerms.map(term => (
+                      <span key={term} className="inline-flex items-center gap-1 rounded-full bg-sky-50 border border-sky-100 px-2 py-0.5 text-[11px] text-sky-700">
+                        <Tag size={9} />
+                        {term}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+              <button
+                onClick={() => setShowReader(true)}
+                className="text-xs text-sky-600 hover:underline"
+              >
+                Open chapter reader →
+              </button>
             </div>
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Key Terms</p>
-              <div className="flex flex-wrap gap-1.5">
-                {chapter.keyTerms.map(term => (
-                  <span key={term} className="inline-flex items-center gap-1 rounded-full bg-sky-50 border border-sky-100 px-2 py-0.5 text-[11px] text-sky-700">
-                    <Tag size={9} />
-                    {term}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-        </CardContent>
+          </CardContent>
+        )}
+      </Card>
+
+      {showReader && (
+        <ChapterReaderModal
+          chapter={chapter}
+          topicId={topicId}
+          onClose={() => setShowReader(false)}
+        />
       )}
-    </Card>
+    </>
   );
 }
 
@@ -94,7 +123,7 @@ export function StudyContent({ syllabus }: Props) {
   const progressPct = Math.round((completedCount / totalChapters) * 100);
 
   const totalMinutes = syllabus.chapters.reduce((sum, c) => sum + c.estimatedMinutes, 0);
-  const doneMinutes = syllabus.chapters.filter(c => completedIds.has(c.id)).reduce((sum, c) => sum + c.estimatedMinutes, 0);
+  const doneMinutes  = syllabus.chapters.filter(c => completedIds.has(c.id)).reduce((sum, c) => sum + c.estimatedMinutes, 0);
 
   return (
     <div className="space-y-5">
@@ -144,6 +173,7 @@ export function StudyContent({ syllabus }: Props) {
             <ChapterCard
               key={chapter.id}
               chapter={chapter}
+              topicId={activeLevel}
               completed={completedIds.has(chapter.id)}
               onToggle={() => dispatch({ type: 'TOGGLE_CHAPTER', level: activeLevel, chapterId: chapter.id })}
             />

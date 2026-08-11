@@ -1,29 +1,46 @@
 'use client';
 
-import React, { createContext, useContext, useEffect, useReducer, useCallback } from 'react';
-import { AppState, Level, Tab, GoalSettings, StudyTask, TestAttempt, ChapterProgress } from '@/types';
+import React, { createContext, useContext, useEffect, useReducer } from 'react';
+import { AppState, AppView, TopicId, Tab, GoalSettings, StudyTask, TestAttempt, ChapterProgress, Topic, ChapterNote } from '@/types';
 import { loadState, saveState, generateStudyTasks, RichChapter } from './store';
 import { formatDate } from './utils';
 
-// ─── Action types ─────────────────────────────────────────────────────────────
 type Action =
-  | { type: 'SET_LEVEL'; level: Level }
+  | { type: 'LOAD'; state: AppState }
+  | { type: 'SET_VIEW'; view: AppView }
+  | { type: 'SET_LEVEL'; level: TopicId }
   | { type: 'SET_TAB'; tab: Tab }
-  | { type: 'SET_GOAL'; level: Level; goal: GoalSettings; chapters: RichChapter[] }
-  | { type: 'TOGGLE_CHAPTER'; level: Level; chapterId: string }
+  | { type: 'SET_GOAL'; level: TopicId; goal: GoalSettings; chapters: RichChapter[] }
+  | { type: 'TOGGLE_CHAPTER'; level: TopicId; chapterId: string }
   | { type: 'TOGGLE_TASK'; taskId: string }
   | { type: 'ADD_ATTEMPT'; attempt: TestAttempt }
-  | { type: 'RESET_LEVEL'; level: Level }
+  | { type: 'RESET_LEVEL'; level: TopicId }
   | { type: 'RESET_ALL' }
-  | { type: 'LOAD'; state: AppState };
+  | { type: 'ADD_TOPIC'; topic: Topic }
+  | { type: 'DELETE_TOPIC'; topicId: TopicId }
+  | { type: 'SAVE_CHAPTER_NOTE'; note: ChapterNote };
+
+function addStudyDate(state: AppState): Pick<AppState, 'streak' | 'lastStudyDate' | 'streakHistory'> {
+  const today = formatDate(new Date());
+  if (state.lastStudyDate === today) {
+    return { streak: state.streak, lastStudyDate: today, streakHistory: state.streakHistory };
+  }
+  const history = state.streakHistory.includes(today)
+    ? state.streakHistory
+    : [...state.streakHistory, today];
+  return { streak: state.streak + 1, lastStudyDate: today, streakHistory: history };
+}
 
 function reducer(state: AppState, action: Action): AppState {
   switch (action.type) {
     case 'LOAD':
       return action.state;
 
+    case 'SET_VIEW':
+      return { ...state, view: action.view };
+
     case 'SET_LEVEL':
-      return { ...state, activeLevel: action.level, activeTab: 'study' };
+      return { ...state, view: 'topic', activeLevel: action.level, activeTab: 'study' };
 
     case 'SET_TAB':
       return { ...state, activeTab: action.tab };
@@ -49,36 +66,24 @@ function reducer(state: AppState, action: Action): AppState {
           )
         : [...progress, { chapterId: action.chapterId, completed: true, completedAt: new Date().toISOString() }];
 
-      const today = formatDate(new Date());
-      const newStreak = state.lastStudyDate === today ? state.streak : state.streak + 1;
-
       return {
         ...state,
         chapterProgress: { ...state.chapterProgress, [action.level]: updated },
-        streak: newStreak,
-        lastStudyDate: today,
+        ...addStudyDate(state),
       };
     }
 
-    case 'TOGGLE_TASK': {
-      const today = formatDate(new Date());
-      const newStreak = state.lastStudyDate === today ? state.streak : state.streak + 1;
+    case 'TOGGLE_TASK':
       return {
         ...state,
         studyTasks: state.studyTasks.map(t =>
           t.id === action.taskId ? { ...t, completed: !t.completed } : t
         ),
-        streak: newStreak,
-        lastStudyDate: today,
+        ...addStudyDate(state),
       };
-    }
 
-    case 'ADD_ATTEMPT': {
-      return {
-        ...state,
-        testAttempts: [...state.testAttempts, action.attempt],
-      };
-    }
+    case 'ADD_ATTEMPT':
+      return { ...state, testAttempts: [...state.testAttempts, action.attempt] };
 
     case 'RESET_LEVEL':
       return {
@@ -91,23 +96,49 @@ function reducer(state: AppState, action: Action): AppState {
 
     case 'RESET_ALL':
       return {
-        activeLevel: 'entry',
-        activeTab: 'study',
-        entryPassed: false,
-        goalSettings: { entry: null, intermediate: null },
-        chapterProgress: { entry: [], intermediate: [] },
+        ...state,
+        goalSettings: {},
+        chapterProgress: {},
         studyTasks: [],
         testAttempts: [],
         streak: 0,
         lastStudyDate: '',
+        streakHistory: [],
       };
+
+    case 'ADD_TOPIC':
+      return { ...state, topics: [...state.topics, action.topic] };
+
+    case 'DELETE_TOPIC': {
+      const remaining = state.topics.filter(t => t.id !== action.topicId);
+      const gs = { ...state.goalSettings };
+      const cp = { ...state.chapterProgress };
+      delete gs[action.topicId];
+      delete cp[action.topicId];
+      return {
+        ...state,
+        topics: remaining,
+        goalSettings: gs,
+        chapterProgress: cp,
+        studyTasks: state.studyTasks.filter(t => t.level !== action.topicId),
+        testAttempts: state.testAttempts.filter(a => a.level !== action.topicId),
+        activeLevel: state.activeLevel === action.topicId ? (remaining[0]?.id ?? 'entry') : state.activeLevel,
+        view: state.activeLevel === action.topicId ? 'overview' : state.view,
+      };
+    }
+
+    case 'SAVE_CHAPTER_NOTE': {
+      const others = state.chapterNotes.filter(
+        n => !(n.chapterId === action.note.chapterId && n.topicId === action.note.topicId)
+      );
+      return { ...state, chapterNotes: [...others, action.note] };
+    }
 
     default:
       return state;
   }
 }
 
-// ─── Context ──────────────────────────────────────────────────────────────────
 interface ContextValue {
   state: AppState;
   dispatch: React.Dispatch<Action>;

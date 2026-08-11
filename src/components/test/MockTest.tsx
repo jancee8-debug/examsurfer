@@ -3,14 +3,14 @@
 import React, { useState, useCallback } from 'react';
 import { CheckCircle2, XCircle, ChevronRight, RotateCcw, Trophy, AlertTriangle, Clock } from 'lucide-react';
 import { useAppState } from '@/lib/context';
-import { Question, Level, TestAttempt } from '@/types';
+import { Question, TopicId, TestAttempt } from '@/types';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
 
-interface Props { questions: Question[]; level: Level }
+interface Props { questions: Question[]; level: TopicId }
 
 type Phase = 'setup' | 'active' | 'review';
 

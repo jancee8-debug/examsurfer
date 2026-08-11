@@ -1,9 +1,10 @@
 'use client';
 
 import React from 'react';
-import { BookOpen, CalendarDays, ClipboardList, BarChart2, Menu } from 'lucide-react';
+import { BookOpen, CalendarDays, ClipboardList, BarChart2, Menu, ChevronLeft } from 'lucide-react';
 import { useAppState } from '@/lib/context';
 import { Tab } from '@/types';
+import { getTopicColorClasses } from '@/lib/store';
 import { cn } from '@/lib/utils';
 
 interface HeaderProps {
@@ -11,17 +12,19 @@ interface HeaderProps {
 }
 
 const tabs: { id: Tab; label: string; icon: React.ReactNode }[] = [
-  { id: 'study', label: 'Study Content', icon: <BookOpen size={15} /> },
-  { id: 'schedule', label: 'Schedule', icon: <CalendarDays size={15} /> },
-  { id: 'test', label: 'Mock Test', icon: <ClipboardList size={15} /> },
-  { id: 'analytics', label: 'Analytics', icon: <BarChart2 size={15} /> },
+  { id: 'study',     label: 'Study Content', icon: <BookOpen size={15} /> },
+  { id: 'schedule',  label: 'Schedule',       icon: <CalendarDays size={15} /> },
+  { id: 'test',      label: 'Mock Test',      icon: <ClipboardList size={15} /> },
+  { id: 'analytics', label: 'Analytics',      icon: <BarChart2 size={15} /> },
 ];
 
 export function Header({ onMenuClick }: HeaderProps) {
   const { state, dispatch } = useAppState();
-  const { activeTab, activeLevel } = state;
+  const { activeTab, activeLevel, topics } = state;
 
-  const levelLabel = activeLevel === 'entry' ? 'Entry Level' : 'Intermediate Level';
+  const topic = topics.find(t => t.id === activeLevel);
+  const topicName = topic?.name ?? activeLevel;
+  const colors = getTopicColorClasses(topic?.color ?? 'sky');
 
   return (
     <header className="sticky top-0 z-30 bg-white border-b border-slate-200">
@@ -32,8 +35,16 @@ export function Header({ onMenuClick }: HeaderProps) {
         >
           <Menu size={20} />
         </button>
-        <div className="flex-1 min-w-0">
-          <h1 className="text-sm font-semibold text-slate-900 truncate">{levelLabel}</h1>
+        <button
+          onClick={() => dispatch({ type: 'SET_VIEW', view: 'overview' })}
+          className="hidden sm:flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-700 transition-colors"
+        >
+          <ChevronLeft size={14} />
+          <span>Topics</span>
+        </button>
+        <div className="flex items-center gap-2 min-w-0">
+          <span className={cn('h-2.5 w-2.5 rounded-full shrink-0', colors.dot)} />
+          <h1 className="text-sm font-semibold text-slate-900 truncate">{topicName}</h1>
         </div>
       </div>
 

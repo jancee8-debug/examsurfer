@@ -1,5 +1,7 @@
-export type Level = 'entry' | 'intermediate';
+export type TopicId = string;
+export type Level = TopicId; // backward compat alias
 export type Tab = 'study' | 'schedule' | 'test' | 'analytics';
+export type AppView = 'overview' | 'topic' | 'master-calendar';
 
 export interface Chapter {
   id: string;
@@ -12,7 +14,7 @@ export interface Chapter {
 }
 
 export interface Syllabus {
-  level: Level;
+  level: TopicId;
   title: string;
   totalPages: number;
   estimatedHours: number;
@@ -32,13 +34,23 @@ export interface Question {
   explanation: string;
 }
 
+export interface Topic {
+  id: TopicId;
+  name: string;
+  color: string; // 'sky' | 'violet' | 'emerald' | 'rose' | 'amber' | 'indigo' | 'orange'
+  isBuiltIn: boolean;
+  createdAt: string;
+  syllabus: Syllabus;
+  questions: Question[];
+}
+
 export interface StudyTask {
   id: string;
-  date: string; // ISO date string YYYY-MM-DD
-  level: Level;
+  date: string; // YYYY-MM-DD
+  level: TopicId;
   chapterId: string;
   title: string;
-  detail?: string; // rich sub-chapter/page/topic breakdown
+  detail?: string;
   type: 'reading' | 'revision' | 'mock_exam' | 'exam_deadline';
   estimatedMinutes: number;
   completed: boolean;
@@ -46,7 +58,7 @@ export interface StudyTask {
 
 export interface TestAttempt {
   id: string;
-  level: Level;
+  level: TopicId;
   date: string;
   score: number;
   total: number;
@@ -61,6 +73,13 @@ export interface ChapterProgress {
   completedAt?: string;
 }
 
+export interface ChapterNote {
+  chapterId: string;
+  topicId: TopicId;
+  content: string;
+  updatedAt: string;
+}
+
 export interface GoalSettings {
   targetExamDate: string;
   dailyStudyMinutes: number;
@@ -68,13 +87,18 @@ export interface GoalSettings {
 }
 
 export interface AppState {
-  activeLevel: Level;
+  view: AppView;
+  activeLevel: TopicId;
   activeTab: Tab;
-  entryPassed: boolean;
-  goalSettings: Record<Level, GoalSettings | null>;
-  chapterProgress: Record<Level, ChapterProgress[]>;
+  entryPassed: boolean; // legacy field
+  topics: Topic[];
+  goalSettings: Record<TopicId, GoalSettings | null>;
+  chapterProgress: Record<TopicId, ChapterProgress[]>;
+  chapterNotes: ChapterNote[];
   studyTasks: StudyTask[];
   testAttempts: TestAttempt[];
   streak: number;
   lastStudyDate: string;
+  streakHistory: string[]; // YYYY-MM-DD dates of study activity
+  pomodoroMinutes: number;
 }

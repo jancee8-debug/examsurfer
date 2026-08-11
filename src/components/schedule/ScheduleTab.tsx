@@ -3,12 +3,12 @@
 import React, { useState } from 'react';
 import { RefreshCw } from 'lucide-react';
 import { useAppState } from '@/lib/context';
-import { Level, Syllabus } from '@/types';
+import { TopicId, Syllabus } from '@/types';
 import { GoalSetup } from './GoalSetup';
 import { CalendarView } from './CalendarView';
 import { Button } from '@/components/ui/button';
 
-interface Props { level: Level; syllabus: Syllabus }
+interface Props { level: TopicId; syllabus: Syllabus }
 
 export function ScheduleTab({ level, syllabus }: Props) {
   const { state, dispatch } = useAppState();
@@ -23,8 +23,8 @@ export function ScheduleTab({ level, syllabus }: Props) {
     <div className="space-y-4">
       <div className="flex items-center justify-between flex-wrap gap-2">
         <div>
-          <h2 className="text-sm font-semibold text-slate-900 text-slate-900">Study Schedule</h2>
-          <p className="text-xs text-slate-500 text-slate-500 mt-0.5">
+          <h2 className="text-sm font-semibold text-slate-900">Study Schedule</h2>
+          <p className="text-xs text-slate-500 mt-0.5">
             Target: {new Date(goal.targetExamDate + 'T00:00:00').toLocaleDateString()} · {goal.dailyStudyMinutes}min/day
           </p>
         </div>
@@ -36,7 +36,7 @@ export function ScheduleTab({ level, syllabus }: Props) {
             variant="destructive"
             size="sm"
             onClick={() => {
-              if (confirm('Reset schedule for this level?')) dispatch({ type: 'RESET_LEVEL', level });
+              if (confirm('Reset schedule for this topic?')) dispatch({ type: 'RESET_LEVEL', level });
             }}
           >
             Reset

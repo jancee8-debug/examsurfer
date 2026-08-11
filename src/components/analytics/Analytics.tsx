@@ -3,14 +3,14 @@
 import React from 'react';
 import { Trophy, Target, TrendingUp, BarChart2, RotateCcw, CheckCircle2, Clock } from 'lucide-react';
 import { useAppState } from '@/lib/context';
-import { Level, Syllabus, TestAttempt } from '@/types';
+import { TopicId, Syllabus, TestAttempt } from '@/types';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 
-interface Props { level: Level; syllabus: Syllabus }
+interface Props { level: TopicId; syllabus: Syllabus }
 
 function ScoreBar({ attempt }: { attempt: TestAttempt }) {
   const pct = Math.round((attempt.score / attempt.total) * 100);
@@ -191,7 +191,7 @@ export function Analytics({ level, syllabus }: Props) {
             }
           }}
         >
-          Reset {level === 'entry' ? 'Entry' : 'Intermediate'} Level
+          Reset Topic Data
         </Button>
       </div>
     </div>
