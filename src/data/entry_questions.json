@@ -1,0 +1,702 @@
+[
+  {
+    "id": "eq1",
+    "chapter": "ch1",
+    "difficulty": "easy",
+    "question": "Which of the following best describes a liquid market?",
+    "options": [
+      "A market where assets can be bought/sold quickly without large price impact",
+      "A market that only trades cash equivalents",
+      "A market with strict government oversight",
+      "A market open 24 hours a day"
+    ],
+    "correct": 0,
+    "explanation": "A liquid market allows participants to transact quickly with minimal price impact, ensuring fair pricing and efficient capital allocation."
+  },
+  {
+    "id": "eq2",
+    "chapter": "ch1",
+    "difficulty": "easy",
+    "question": "The bid-ask spread represents:",
+    "options": [
+      "The difference between the highest buy price and lowest sell price",
+      "The total trading volume in a day",
+      "The annual return on an investment",
+      "The commission charged by brokers"
+    ],
+    "correct": 0,
+    "explanation": "The bid-ask spread is the difference between what buyers will pay (bid) and what sellers will accept (ask), representing the cost of immediate execution."
+  },
+  {
+    "id": "eq3",
+    "chapter": "ch1",
+    "difficulty": "medium",
+    "question": "Which entity typically acts as a market maker?",
+    "options": [
+      "Retail investor",
+      "Broker-dealer maintaining continuous bid and ask quotes",
+      "Central bank",
+      "Stock exchange itself"
+    ],
+    "correct": 1,
+    "explanation": "Market makers are broker-dealers who continuously quote bid and ask prices, providing liquidity to the market and facilitating trading."
+  },
+  {
+    "id": "eq4",
+    "chapter": "ch2",
+    "difficulty": "easy",
+    "question": "What does the P/E ratio measure?",
+    "options": [
+      "Price per unit of earnings",
+      "Profit over equity",
+      "Portfolio efficiency",
+      "Price to earnings ratio — how much investors pay per dollar of earnings"
+    ],
+    "correct": 3,
+    "explanation": "The Price-to-Earnings (P/E) ratio measures how much investors are willing to pay for each dollar of a company's earnings. A higher P/E indicates growth expectations."
+  },
+  {
+    "id": "eq5",
+    "chapter": "ch2",
+    "difficulty": "easy",
+    "question": "Preferred stock typically offers:",
+    "options": [
+      "Higher voting rights than common stock",
+      "Fixed dividend payments with priority over common shareholders",
+      "Unlimited upside participation",
+      "No claim on company assets in liquidation"
+    ],
+    "correct": 1,
+    "explanation": "Preferred stockholders receive fixed dividends before common stockholders and have priority in asset distribution during liquidation, but usually have limited voting rights."
+  },
+  {
+    "id": "eq6",
+    "chapter": "ch2",
+    "difficulty": "medium",
+    "question": "Market capitalisation is calculated as:",
+    "options": [
+      "Total assets minus total liabilities",
+      "Share price multiplied by total shares outstanding",
+      "Annual revenue multiplied by profit margin",
+      "Book value per share times number of shares"
+    ],
+    "correct": 1,
+    "explanation": "Market capitalisation = Current Share Price × Total Shares Outstanding. It represents the total market value of a company's equity."
+  },
+  {
+    "id": "eq7",
+    "chapter": "ch3",
+    "difficulty": "easy",
+    "question": "When interest rates rise, bond prices:",
+    "options": [
+      "Rise proportionally",
+      "Fall",
+      "Remain unchanged",
+      "Become more volatile only"
+    ],
+    "correct": 1,
+    "explanation": "Bond prices and interest rates have an inverse relationship. When rates rise, existing bonds with lower coupons become less attractive, so their prices fall."
+  },
+  {
+    "id": "eq8",
+    "chapter": "ch3",
+    "difficulty": "medium",
+    "question": "Duration is best described as:",
+    "options": [
+      "The maturity date of a bond",
+      "A measure of a bond's price sensitivity to interest rate changes",
+      "The total coupon payments over a bond's life",
+      "The time since bond issuance"
+    ],
+    "correct": 1,
+    "explanation": "Duration measures the weighted average time to receive cash flows and quantifies a bond's interest rate sensitivity. Higher duration = greater price sensitivity."
+  },
+  {
+    "id": "eq9",
+    "chapter": "ch3",
+    "difficulty": "medium",
+    "question": "Yield to Maturity (YTM) assumes:",
+    "options": [
+      "The bond will be sold before maturity",
+      "All coupon payments are reinvested at the YTM rate",
+      "The issuer will default",
+      "Interest rates will increase"
+    ],
+    "correct": 1,
+    "explanation": "YTM assumes the investor holds the bond to maturity and reinvests all coupons at the YTM rate, making it a theoretical rather than realized return."
+  },
+  {
+    "id": "eq10",
+    "chapter": "ch3",
+    "difficulty": "hard",
+    "question": "A bond trading at a premium means:",
+    "options": [
+      "Its yield is below its coupon rate",
+      "Its yield is above its coupon rate",
+      "It has high credit risk",
+      "It matures in less than one year"
+    ],
+    "correct": 0,
+    "explanation": "When a bond trades at a premium (above par), its market yield is below the coupon rate because investors pay more for the above-market coupon payments."
+  },
+  {
+    "id": "eq11",
+    "chapter": "ch4",
+    "difficulty": "easy",
+    "question": "A call option gives the buyer the right to:",
+    "options": [
+      "Sell the underlying asset at the strike price",
+      "Buy the underlying asset at the strike price",
+      "Receive dividends without owning the stock",
+      "Borrow shares for short selling"
+    ],
+    "correct": 1,
+    "explanation": "A call option grants the buyer the right (not obligation) to purchase the underlying asset at the predetermined strike price before or at expiration."
+  },
+  {
+    "id": "eq12",
+    "chapter": "ch4",
+    "difficulty": "easy",
+    "question": "The premium of an option refers to:",
+    "options": [
+      "The strike price minus current price",
+      "The price paid to acquire the option contract",
+      "The dividend yield of the underlying",
+      "The expiry date premium"
+    ],
+    "correct": 1,
+    "explanation": "The option premium is the price paid by the buyer to the seller for the rights granted by the option contract."
+  },
+  {
+    "id": "eq13",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "A futures contract differs from a forward contract primarily because:",
+    "options": [
+      "Futures are only for commodities",
+      "Futures are standardised and traded on exchanges with daily mark-to-market",
+      "Forwards always require physical delivery",
+      "Futures have no expiry date"
+    ],
+    "correct": 1,
+    "explanation": "Futures are standardized contracts traded on regulated exchanges with daily mark-to-market settlement, reducing counterparty risk versus bespoke OTC forward contracts."
+  },
+  {
+    "id": "eq14",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "An interest rate swap typically involves:",
+    "options": [
+      "Exchanging equity for bonds",
+      "One party paying fixed rate, another paying floating rate on a notional amount",
+      "Converting currency from one to another",
+      "Swapping dividend rights"
+    ],
+    "correct": 1,
+    "explanation": "In a plain vanilla interest rate swap, one counterparty pays a fixed rate while the other pays a floating rate (e.g., LIBOR/SOFR) on a agreed notional principal."
+  },
+  {
+    "id": "eq15",
+    "chapter": "ch5",
+    "difficulty": "easy",
+    "question": "Diversification helps reduce:",
+    "options": [
+      "Systematic (market) risk",
+      "Unsystematic (company-specific) risk",
+      "Both types equally",
+      "Inflation risk"
+    ],
+    "correct": 1,
+    "explanation": "Diversification reduces unsystematic (idiosyncratic) risk by spreading investments across uncorrelated assets, but cannot eliminate systematic market-wide risk."
+  },
+  {
+    "id": "eq16",
+    "chapter": "ch5",
+    "difficulty": "medium",
+    "question": "A portfolio with a beta of 1.5 is expected to:",
+    "options": [
+      "Rise 1.5% when the market rises 1%",
+      "Outperform the market by 50% always",
+      "Have 50% lower volatility than the market",
+      "Generate 1.5x the risk-free rate"
+    ],
+    "correct": 0,
+    "explanation": "Beta measures systematic risk relative to the market. A beta of 1.5 means the portfolio is expected to move 1.5% for every 1% move in the benchmark index."
+  },
+  {
+    "id": "eq17",
+    "chapter": "ch5",
+    "difficulty": "medium",
+    "question": "The Sharpe Ratio measures:",
+    "options": [
+      "Absolute return of a portfolio",
+      "Return per unit of total risk (excess return over risk-free rate divided by standard deviation)",
+      "Correlation between two assets",
+      "Maximum drawdown of a strategy"
+    ],
+    "correct": 1,
+    "explanation": "Sharpe Ratio = (Portfolio Return − Risk-Free Rate) / Standard Deviation. It measures how much excess return is generated per unit of total risk taken."
+  },
+  {
+    "id": "eq18",
+    "chapter": "ch5",
+    "difficulty": "hard",
+    "question": "In Modern Portfolio Theory, the efficient frontier represents:",
+    "options": [
+      "The set of portfolios with maximum return at each risk level",
+      "All possible portfolio combinations",
+      "The minimum variance portfolio only",
+      "Portfolios that beat the market"
+    ],
+    "correct": 0,
+    "explanation": "The efficient frontier shows portfolios that maximise expected return for a given level of risk (or minimise risk for a given expected return). Rational investors should hold portfolios on this frontier."
+  },
+  {
+    "id": "eq19",
+    "chapter": "ch6",
+    "difficulty": "easy",
+    "question": "EBITDA stands for:",
+    "options": [
+      "Earnings Before Interest, Taxes, Depreciation, and Amortisation",
+      "Equity Balance Including Total Debt and Assets",
+      "Expected Benefits in the Default Assessment",
+      "Earnings Benchmark for Industry Trading and Analysis"
+    ],
+    "correct": 0,
+    "explanation": "EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortisation) is a proxy for operating cash flow and removes accounting and financing differences for comparability."
+  },
+  {
+    "id": "eq20",
+    "chapter": "ch6",
+    "difficulty": "easy",
+    "question": "The current ratio is calculated as:",
+    "options": [
+      "Total assets / Total liabilities",
+      "Current assets / Current liabilities",
+      "Net income / Revenue",
+      "Cash / Short-term debt"
+    ],
+    "correct": 1,
+    "explanation": "The current ratio (Current Assets / Current Liabilities) measures short-term liquidity. A ratio > 1 indicates the company can cover near-term obligations."
+  },
+  {
+    "id": "eq21",
+    "chapter": "ch6",
+    "difficulty": "medium",
+    "question": "Return on Equity (ROE) measures:",
+    "options": [
+      "How efficiently a company uses all its assets",
+      "Net profit generated per dollar of shareholder equity",
+      "Dividend payout as a proportion of earnings",
+      "Operating margin after interest expenses"
+    ],
+    "correct": 1,
+    "explanation": "ROE = Net Income / Shareholders' Equity. It shows how efficiently management uses equity capital to generate profit. High ROE indicates strong shareholder value creation."
+  },
+  {
+    "id": "eq22",
+    "chapter": "ch6",
+    "difficulty": "medium",
+    "question": "Working capital is defined as:",
+    "options": [
+      "Long-term assets minus long-term liabilities",
+      "Current assets minus current liabilities",
+      "Total equity minus retained earnings",
+      "Fixed assets minus depreciation"
+    ],
+    "correct": 1,
+    "explanation": "Working Capital = Current Assets − Current Liabilities. Positive working capital indicates a company can fund day-to-day operations without needing additional financing."
+  },
+  {
+    "id": "eq23",
+    "chapter": "ch7",
+    "difficulty": "easy",
+    "question": "KYC in financial services stands for:",
+    "options": [
+      "Keep Your Capital",
+      "Know Your Customer",
+      "Key Yield Calculation",
+      "Korean Yen Currency"
+    ],
+    "correct": 1,
+    "explanation": "Know Your Customer (KYC) refers to processes financial institutions use to verify client identity, assess suitability, and prevent financial crime including money laundering."
+  },
+  {
+    "id": "eq24",
+    "chapter": "ch7",
+    "difficulty": "easy",
+    "question": "Insider trading is illegal because:",
+    "options": [
+      "It generates too much profit",
+      "It uses material non-public information to gain unfair advantage over other market participants",
+      "It is too difficult to monitor",
+      "It reduces market volatility"
+    ],
+    "correct": 1,
+    "explanation": "Insider trading undermines market integrity by allowing those with privileged information to profit at the expense of ordinary investors, destroying trust in fair markets."
+  },
+  {
+    "id": "eq25",
+    "chapter": "ch7",
+    "difficulty": "medium",
+    "question": "The \"best execution\" obligation requires brokers to:",
+    "options": [
+      "Always achieve the lowest possible commission",
+      "Execute client orders at the best available terms considering price, speed, and likelihood of execution",
+      "Route all orders to the largest exchange",
+      "Prioritise institutional orders over retail"
+    ],
+    "correct": 1,
+    "explanation": "Best execution requires firms to take all sufficient steps to obtain the best possible result for clients, considering factors like price, costs, speed, and likelihood of execution."
+  },
+  {
+    "id": "eq26",
+    "chapter": "ch1",
+    "difficulty": "medium",
+    "question": "An OTC (Over-The-Counter) market differs from an exchange because:",
+    "options": [
+      "It only trades equities",
+      "Trading occurs directly between parties without a centralised exchange",
+      "It has stricter regulations",
+      "Only institutional investors can participate"
+    ],
+    "correct": 1,
+    "explanation": "OTC markets facilitate direct bilateral trading between counterparties without a central exchange. They offer flexibility but less transparency and potentially higher counterparty risk."
+  },
+  {
+    "id": "eq27",
+    "chapter": "ch2",
+    "difficulty": "hard",
+    "question": "Which situation would typically lead to a rights issue?",
+    "options": [
+      "Company buying back shares",
+      "Company raising new equity capital by offering existing shareholders proportional new share purchase rights",
+      "Company paying a special dividend",
+      "Company converting bonds to equity"
+    ],
+    "correct": 1,
+    "explanation": "A rights issue allows existing shareholders to purchase new shares at a discount in proportion to their current holdings, enabling the company to raise capital while protecting shareholders from dilution."
+  },
+  {
+    "id": "eq28",
+    "chapter": "ch3",
+    "difficulty": "hard",
+    "question": "Convexity in bond pricing refers to:",
+    "options": [
+      "The linear relationship between price and yield",
+      "The curvature of the price-yield relationship, showing duration underestimates price increases and overestimates price decreases",
+      "The average maturity of bond payments",
+      "Credit quality changes over time"
+    ],
+    "correct": 1,
+    "explanation": "Convexity captures the non-linear (curved) relationship between bond prices and yields. Positive convexity means bonds gain more when yields fall than they lose when yields rise."
+  },
+  {
+    "id": "eq29",
+    "chapter": "ch4",
+    "difficulty": "hard",
+    "question": "An option is \"in the money\" when:",
+    "options": [
+      "The holder is making a profit net of premium paid",
+      "The intrinsic value is positive (for call: spot > strike; for put: strike > spot)",
+      "The option is about to expire",
+      "Implied volatility is high"
+    ],
+    "correct": 1,
+    "explanation": "An option has positive intrinsic value when it could be exercised profitably: a call is in-the-money when spot price > strike price; a put when strike price > spot price."
+  },
+  {
+    "id": "eq30",
+    "chapter": "ch5",
+    "difficulty": "hard",
+    "question": "The Capital Asset Pricing Model (CAPM) states that expected return equals:",
+    "options": [
+      "Risk-free rate plus dividend yield",
+      "Risk-free rate plus beta multiplied by the market risk premium",
+      "Market return times beta",
+      "Risk-free rate plus Sharpe ratio"
+    ],
+    "correct": 1,
+    "explanation": "CAPM: E(R) = Rf + β × (Rm − Rf). Expected return = risk-free rate + beta × market risk premium. It establishes that only systematic risk (beta) is compensated in equilibrium."
+  },
+  {
+    "id": "eq31",
+    "chapter": "ch6",
+    "difficulty": "hard",
+    "question": "Which financial statement shows changes in a company's cash position?",
+    "options": [
+      "Balance Sheet",
+      "Income Statement",
+      "Cash Flow Statement",
+      "Statement of Changes in Equity"
+    ],
+    "correct": 2,
+    "explanation": "The Cash Flow Statement tracks inflows and outflows of cash through operating, investing, and financing activities, showing the actual cash generated or used in a period."
+  },
+  {
+    "id": "eq32",
+    "chapter": "ch7",
+    "difficulty": "hard",
+    "question": "Under a fiduciary standard, a financial advisor must:",
+    "options": [
+      "Recommend only products from preferred providers",
+      "Act in the best interest of the client, even when it conflicts with the advisor's own interests",
+      "Disclose conflicts of interest but still proceed",
+      "Maximise firm revenue within regulatory limits"
+    ],
+    "correct": 1,
+    "explanation": "A fiduciary duty is the highest standard of care, requiring advisors to put client interests ahead of their own, disclose all conflicts, and avoid self-dealing."
+  },
+  {
+    "id": "eq33",
+    "chapter": "ch1",
+    "difficulty": "easy",
+    "question": "Which of the following is a primary market transaction?",
+    "options": [
+      "Buying shares on the stock exchange",
+      "Purchasing government bonds at auction from the central bank",
+      "Trading currencies in the forex market",
+      "Selling shares through a broker"
+    ],
+    "correct": 1,
+    "explanation": "Primary markets involve the issuance of new securities directly from issuers to investors (e.g., IPOs, bond auctions). Secondary markets involve trading of already-issued securities."
+  },
+  {
+    "id": "eq34",
+    "chapter": "ch2",
+    "difficulty": "medium",
+    "question": "A stock split of 2-for-1 means:",
+    "options": [
+      "The company buys back half its shares",
+      "Each existing share becomes two shares at half the original price",
+      "Shareholders receive one new share for every two held",
+      "The stock price doubles"
+    ],
+    "correct": 1,
+    "explanation": "In a 2-for-1 stock split, each share is divided into two shares at half the price. Total market cap is unchanged, but shares become more affordable and liquidity may improve."
+  },
+  {
+    "id": "eq35",
+    "chapter": "ch3",
+    "difficulty": "easy",
+    "question": "A zero-coupon bond:",
+    "options": [
+      "Pays interest monthly",
+      "Pays a large coupon at maturity only",
+      "Is issued at a discount and redeemed at par with no periodic interest payments",
+      "Has zero credit risk"
+    ],
+    "correct": 2,
+    "explanation": "Zero-coupon bonds are issued below par value and redeemed at par at maturity. The investor's return comes entirely from the price appreciation rather than coupon payments."
+  },
+  {
+    "id": "eq36",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "What does it mean to \"write\" a put option?",
+    "options": [
+      "Buy a put option",
+      "Short sell the underlying stock",
+      "Sell a put option, obligating yourself to buy the underlying at the strike if exercised",
+      "Document the option terms in writing"
+    ],
+    "correct": 2,
+    "explanation": "Writing (selling) a put option creates an obligation for the seller to purchase the underlying asset at the strike price if the option buyer exercises it."
+  },
+  {
+    "id": "eq37",
+    "chapter": "ch5",
+    "difficulty": "medium",
+    "question": "Strategic asset allocation refers to:",
+    "options": [
+      "Frequent rebalancing to exploit short-term opportunities",
+      "Long-term target weights for asset classes aligned with investment policy and objectives",
+      "Allocating assets to a single manager",
+      "Holding only the most volatile assets"
+    ],
+    "correct": 1,
+    "explanation": "Strategic asset allocation sets long-term target weights for asset classes (equities, bonds, alternatives) based on the investor's risk tolerance, objectives, and investment horizon."
+  },
+  {
+    "id": "eq38",
+    "chapter": "ch6",
+    "difficulty": "medium",
+    "question": "Net profit margin is calculated as:",
+    "options": [
+      "Gross profit / Revenue",
+      "Net income / Total assets",
+      "Net income / Revenue",
+      "Operating income / Equity"
+    ],
+    "correct": 2,
+    "explanation": "Net Profit Margin = Net Income / Revenue × 100%. It measures what percentage of revenue remains as profit after all expenses, taxes, and interest."
+  },
+  {
+    "id": "eq39",
+    "chapter": "ch7",
+    "difficulty": "medium",
+    "question": "AML (Anti-Money Laundering) controls are designed to:",
+    "options": [
+      "Increase market liquidity",
+      "Prevent criminals from disguising illegally obtained funds as legitimate income",
+      "Reduce transaction costs",
+      "Monitor high-frequency trading"
+    ],
+    "correct": 1,
+    "explanation": "AML regulations require financial institutions to detect and report suspicious activity that could indicate money laundering — the process of making illegally obtained money appear legitimate."
+  },
+  {
+    "id": "eq40",
+    "chapter": "ch1",
+    "difficulty": "hard",
+    "question": "Which statement about market microstructure is most accurate?",
+    "options": [
+      "All markets use the same price discovery mechanism",
+      "Market microstructure studies how trading mechanisms affect price formation and transaction costs",
+      "Market microstructure only applies to equity markets",
+      "Market makers are prohibited from holding inventory"
+    ],
+    "correct": 1,
+    "explanation": "Market microstructure examines how the design of trading systems — order types, price discovery, transparency, and participant behaviour — influences prices and transaction costs."
+  },
+  {
+    "id": "eq41",
+    "chapter": "ch2",
+    "difficulty": "easy",
+    "question": "Book value per share represents:",
+    "options": [
+      "The current market price of a share",
+      "Net assets of the company divided by shares outstanding",
+      "Total revenue divided by shares outstanding",
+      "Annual dividend per share"
+    ],
+    "correct": 1,
+    "explanation": "Book value per share = (Total Assets − Total Liabilities) / Shares Outstanding. It represents the accounting value of each share based on balance sheet figures."
+  },
+  {
+    "id": "eq42",
+    "chapter": "ch3",
+    "difficulty": "medium",
+    "question": "Investment grade bonds are rated:",
+    "options": [
+      "BB+ or below by S&P",
+      "BBB− or above by S&P (or equivalent by Moody's)",
+      "Only by government agencies",
+      "By stock exchanges directly"
+    ],
+    "correct": 1,
+    "explanation": "Investment grade bonds are rated BBB− or higher (S&P/Fitch) or Baa3 or higher (Moody's), indicating the issuer has adequate capacity to meet financial commitments."
+  },
+  {
+    "id": "eq43",
+    "chapter": "ch4",
+    "difficulty": "easy",
+    "question": "A hedger in derivatives markets is primarily trying to:",
+    "options": [
+      "Maximise speculative profit",
+      "Reduce or offset exposure to existing risk",
+      "Provide liquidity to other market participants",
+      "Arbitrage price differences"
+    ],
+    "correct": 1,
+    "explanation": "Hedgers use derivatives to reduce their exposure to adverse price movements in an asset they already hold or expect to hold, transferring risk to speculators."
+  },
+  {
+    "id": "eq44",
+    "chapter": "ch5",
+    "difficulty": "easy",
+    "question": "Correlation of -1 between two assets means:",
+    "options": [
+      "They move identically in the same direction",
+      "They move perfectly in opposite directions",
+      "They have no relationship",
+      "One drives the other's performance"
+    ],
+    "correct": 1,
+    "explanation": "A correlation of -1 indicates perfect negative correlation — when one asset rises by a given amount, the other falls by the same proportion. This provides maximum diversification benefit."
+  },
+  {
+    "id": "eq45",
+    "chapter": "ch6",
+    "difficulty": "easy",
+    "question": "Depreciation on the income statement represents:",
+    "options": [
+      "Cash paid for new equipment",
+      "The allocation of a tangible asset's cost over its useful life",
+      "Maintenance expenses for existing assets",
+      "The market value decline of assets"
+    ],
+    "correct": 1,
+    "explanation": "Depreciation systematically allocates the cost of a tangible fixed asset over its useful life, reducing taxable income. It is a non-cash expense that appears on the income statement."
+  },
+  {
+    "id": "eq46",
+    "chapter": "ch7",
+    "difficulty": "easy",
+    "question": "Suitability requirements in financial services mean:",
+    "options": [
+      "All products are suitable for all clients",
+      "Advisors must recommend products appropriate for the client's risk tolerance, objectives, and financial situation",
+      "Clients must pass an exam before investing",
+      "Only licensed products can be sold"
+    ],
+    "correct": 1,
+    "explanation": "Suitability rules require financial intermediaries to understand clients' circumstances and only recommend products consistent with their investment objectives, risk tolerance, and financial needs."
+  },
+  {
+    "id": "eq47",
+    "chapter": "ch2",
+    "difficulty": "hard",
+    "question": "Enterprise Value (EV) differs from market capitalisation because:",
+    "options": [
+      "EV uses book values instead of market values",
+      "EV includes debt and subtracts cash, representing the cost to acquire the whole business",
+      "EV only counts equity holders",
+      "Market cap includes all stakeholders"
+    ],
+    "correct": 1,
+    "explanation": "EV = Market Cap + Total Debt − Cash. It represents the theoretical acquisition cost of the entire business regardless of capital structure, making it better for cross-company comparisons."
+  },
+  {
+    "id": "eq48",
+    "chapter": "ch3",
+    "difficulty": "hard",
+    "question": "The credit spread on a corporate bond represents:",
+    "options": [
+      "The difference between long-term and short-term Treasury yields",
+      "Additional yield demanded by investors for bearing credit risk above a risk-free benchmark",
+      "The annual coupon payment percentage",
+      "Foreign exchange risk premium"
+    ],
+    "correct": 1,
+    "explanation": "The credit spread is the yield difference between a corporate bond and a comparable risk-free government bond. It compensates investors for the probability and severity of default."
+  },
+  {
+    "id": "eq49",
+    "chapter": "ch4",
+    "difficulty": "hard",
+    "question": "Time value of an option is greatest when:",
+    "options": [
+      "The option is deep in the money",
+      "The option is at the money and far from expiration",
+      "The option has expired",
+      "Volatility is very low"
+    ],
+    "correct": 1,
+    "explanation": "Time value is maximised for at-the-money options with significant time to expiry, reflecting the probability that the option may expire profitably. Deep in/out-of-the-money options have lower time value."
+  },
+  {
+    "id": "eq50",
+    "chapter": "ch5",
+    "difficulty": "hard",
+    "question": "Which factor most accurately describes why the risk-free rate is used in portfolio theory?",
+    "options": [
+      "It eliminates all investment risk",
+      "It represents the minimum return investors require for zero systematic risk, forming the base of the risk-return tradeoff",
+      "It guarantees inflation protection",
+      "It is set by portfolio managers"
+    ],
+    "correct": 1,
+    "explanation": "The risk-free rate (typically government bond yield) represents compensation for time value of money without taking on any default or market risk, forming the baseline in models like CAPM and Sharpe Ratio."
+  }
+]

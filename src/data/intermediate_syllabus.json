@@ -1,0 +1,149 @@
+{
+  "level": "intermediate",
+  "title": "Intermediate Level Financial Knowledge",
+  "totalPages": 160,
+  "estimatedHours": 56,
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Advanced Equity Analysis",
+      "topics": [
+        "DCF Valuation",
+        "Comparable Company Analysis",
+        "Precedent Transactions",
+        "Sum-of-Parts Valuation"
+      ],
+      "pageStart": 1,
+      "pageEnd": 22,
+      "estimatedMinutes": 120,
+      "keyTerms": [
+        "WACC",
+        "Terminal Value",
+        "Enterprise Value",
+        "EV/EBITDA",
+        "Free Cash Flow"
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Fixed Income Advanced Topics",
+      "topics": [
+        "Yield Curve Analysis",
+        "Interest Rate Risk Management",
+        "Structured Products",
+        "Securitisation"
+      ],
+      "pageStart": 23,
+      "pageEnd": 44,
+      "estimatedMinutes": 130,
+      "keyTerms": [
+        "Duration Matching",
+        "Immunisation",
+        "MBS",
+        "CDO",
+        "Z-Spread"
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Options Strategies & Pricing",
+      "topics": [
+        "Black-Scholes Model",
+        "Greeks",
+        "Volatility Strategies",
+        "Exotic Options"
+      ],
+      "pageStart": 45,
+      "pageEnd": 68,
+      "estimatedMinutes": 140,
+      "keyTerms": [
+        "Delta",
+        "Gamma",
+        "Vega",
+        "Theta",
+        "Implied Volatility"
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "Risk Management",
+      "topics": [
+        "VaR Models",
+        "Stress Testing",
+        "Scenario Analysis",
+        "Operational Risk"
+      ],
+      "pageStart": 69,
+      "pageEnd": 90,
+      "estimatedMinutes": 120,
+      "keyTerms": [
+        "Value at Risk",
+        "Expected Shortfall",
+        "Basel III",
+        "Counterparty Risk",
+        "Credit VaR"
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "Alternative Investments",
+      "topics": [
+        "Private Equity",
+        "Hedge Funds",
+        "Real Assets",
+        "Infrastructure Investments"
+      ],
+      "pageStart": 91,
+      "pageEnd": 112,
+      "estimatedMinutes": 115,
+      "keyTerms": [
+        "IRR",
+        "MOIC",
+        "J-Curve",
+        "Lock-up Period",
+        "Alpha"
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "Macroeconomics & Market Analysis",
+      "topics": [
+        "Economic Indicators",
+        "Monetary Policy",
+        "Fiscal Policy",
+        "Global Market Dynamics"
+      ],
+      "pageStart": 113,
+      "pageEnd": 136,
+      "estimatedMinutes": 120,
+      "keyTerms": [
+        "GDP Growth",
+        "Inflation",
+        "Interest Rate Cycles",
+        "Currency Risk",
+        "Current Account"
+      ]
+    },
+    {
+      "id": "ch7",
+      "title": "Advanced Portfolio Construction",
+      "topics": [
+        "Factor Investing",
+        "Smart Beta",
+        "ESG Integration",
+        "Portfolio Optimisation"
+      ],
+      "pageStart": 137,
+      "pageEnd": 160,
+      "estimatedMinutes": 130,
+      "keyTerms": [
+        "Factor Exposure",
+        "Information Ratio",
+        "Tracking Error",
+        "ESG Score",
+        "Mean-Variance"
+      ]
+    }
+  ],
+  "extractedFromPDF": false
+}

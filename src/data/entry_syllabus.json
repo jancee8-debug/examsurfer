@@ -1,0 +1,149 @@
+{
+  "level": "entry",
+  "title": "Entry Level Financial Knowledge",
+  "totalPages": 120,
+  "estimatedHours": 40,
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Introduction to Financial Markets",
+      "topics": [
+        "Market Participants",
+        "Types of Markets",
+        "Market Microstructure",
+        "Role of Regulators"
+      ],
+      "pageStart": 1,
+      "pageEnd": 18,
+      "estimatedMinutes": 90,
+      "keyTerms": [
+        "Liquidity",
+        "Market Maker",
+        "Bid-Ask Spread",
+        "Exchange",
+        "OTC Market"
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Equity Securities",
+      "topics": [
+        "Common vs Preferred Stock",
+        "IPO Process",
+        "Stock Valuation Basics",
+        "Dividends & Corporate Actions"
+      ],
+      "pageStart": 19,
+      "pageEnd": 34,
+      "estimatedMinutes": 80,
+      "keyTerms": [
+        "P/E Ratio",
+        "Earnings Per Share",
+        "Book Value",
+        "Dividend Yield",
+        "Market Capitalisation"
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Fixed Income Securities",
+      "topics": [
+        "Bond Fundamentals",
+        "Yield & Price Relationship",
+        "Duration & Convexity",
+        "Credit Ratings"
+      ],
+      "pageStart": 35,
+      "pageEnd": 52,
+      "estimatedMinutes": 100,
+      "keyTerms": [
+        "Coupon Rate",
+        "Yield to Maturity",
+        "Duration",
+        "Credit Spread",
+        "Par Value"
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "Derivatives Fundamentals",
+      "topics": [
+        "Options Basics",
+        "Futures & Forwards",
+        "Swaps Overview",
+        "Hedging Strategies"
+      ],
+      "pageStart": 53,
+      "pageEnd": 68,
+      "estimatedMinutes": 90,
+      "keyTerms": [
+        "Call Option",
+        "Put Option",
+        "Strike Price",
+        "Intrinsic Value",
+        "Notional Value"
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "Portfolio Management Basics",
+      "topics": [
+        "Asset Allocation",
+        "Diversification",
+        "Risk & Return",
+        "Investment Objectives"
+      ],
+      "pageStart": 69,
+      "pageEnd": 84,
+      "estimatedMinutes": 80,
+      "keyTerms": [
+        "Systematic Risk",
+        "Unsystematic Risk",
+        "Sharpe Ratio",
+        "Beta",
+        "Correlation"
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "Financial Analysis & Accounting",
+      "topics": [
+        "Balance Sheet",
+        "Income Statement",
+        "Cash Flow Statement",
+        "Financial Ratios"
+      ],
+      "pageStart": 85,
+      "pageEnd": 102,
+      "estimatedMinutes": 95,
+      "keyTerms": [
+        "EBITDA",
+        "Net Profit Margin",
+        "Current Ratio",
+        "Return on Equity",
+        "Working Capital"
+      ]
+    },
+    {
+      "id": "ch7",
+      "title": "Regulatory Framework & Compliance",
+      "topics": [
+        "Key Regulations",
+        "KYC & AML",
+        "Market Conduct Rules",
+        "Fiduciary Duty"
+      ],
+      "pageStart": 103,
+      "pageEnd": 120,
+      "estimatedMinutes": 85,
+      "keyTerms": [
+        "MAS Guidelines",
+        "Suitability",
+        "Disclosure Requirements",
+        "Insider Trading",
+        "Best Execution"
+      ]
+    }
+  ],
+  "extractedFromPDF": false
+}

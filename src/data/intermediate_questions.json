@@ -1,0 +1,702 @@
+[
+  {
+    "id": "iq1",
+    "chapter": "ch1",
+    "difficulty": "medium",
+    "question": "In a Discounted Cash Flow (DCF) valuation, the terminal value typically represents:",
+    "options": [
+      "Revenue in the final forecast year",
+      "The value of all cash flows beyond the explicit forecast period",
+      "The salvage value of company assets",
+      "The current book value of equity"
+    ],
+    "correct": 1,
+    "explanation": "Terminal value captures value beyond the explicit forecast period, often estimated using a perpetuity growth model (TV = FCF × (1+g) / (WACC - g)) or exit multiple approach."
+  },
+  {
+    "id": "iq2",
+    "chapter": "ch1",
+    "difficulty": "medium",
+    "question": "WACC represents the:",
+    "options": [
+      "Weighted average cost of common equity only",
+      "Blended required rate of return across all capital sources (debt and equity), used to discount free cash flows",
+      "Maximum allowable interest rate on corporate bonds",
+      "Average market return over the past 10 years"
+    ],
+    "correct": 1,
+    "explanation": "WACC = (E/V × Re) + (D/V × Rd × (1-T)). It blends the cost of equity and after-tax cost of debt, weighted by capital structure proportions, to discount firm FCFs in DCF."
+  },
+  {
+    "id": "iq3",
+    "chapter": "ch1",
+    "difficulty": "hard",
+    "question": "In comparable company analysis, the EV/EBITDA multiple is preferred over P/E because:",
+    "options": [
+      "It is easier to calculate",
+      "It is capital structure neutral and unaffected by differences in leverage and tax rates across companies",
+      "It always gives a lower valuation",
+      "Equity analysts prefer enterprise value"
+    ],
+    "correct": 1,
+    "explanation": "EV/EBITDA is capital structure-neutral as EV includes debt, allowing comparison across companies with different leverage. P/E is distorted by financing choices and tax differences."
+  },
+  {
+    "id": "iq4",
+    "chapter": "ch2",
+    "difficulty": "medium",
+    "question": "A steep yield curve (long rates >> short rates) typically signals:",
+    "options": [
+      "Deflation expectations",
+      "Economic expansion expectations and/or rising inflation expectations",
+      "Central bank intervention",
+      "Recession imminent"
+    ],
+    "correct": 1,
+    "explanation": "A steep yield curve reflects expectations of future economic growth and higher inflation, which push up long-term yields while near-term rates remain anchored by monetary policy."
+  },
+  {
+    "id": "iq5",
+    "chapter": "ch2",
+    "difficulty": "hard",
+    "question": "Duration matching as an ALM strategy aims to:",
+    "options": [
+      "Match asset and liability maturities only",
+      "Match the duration of assets and liabilities so portfolio value is immune to parallel yield curve shifts",
+      "Maximise bond portfolio yield",
+      "Minimize trading costs"
+    ],
+    "correct": 1,
+    "explanation": "Immunisation via duration matching ensures that, for a given parallel shift in yield curve, the change in asset value equals the change in liability value, protecting the surplus."
+  },
+  {
+    "id": "iq6",
+    "chapter": "ch3",
+    "difficulty": "medium",
+    "question": "Delta of an option measures:",
+    "options": [
+      "Change in option price per unit change in implied volatility",
+      "Change in option price per unit change in underlying price",
+      "Change in delta per unit change in underlying price",
+      "Change in option price per day"
+    ],
+    "correct": 1,
+    "explanation": "Delta (Δ) = ∂V/∂S — the sensitivity of option price to a unit move in the underlying. A call option has delta between 0 and 1; puts between -1 and 0."
+  },
+  {
+    "id": "iq7",
+    "chapter": "ch3",
+    "difficulty": "hard",
+    "question": "Vega measures an option's sensitivity to:",
+    "options": [
+      "Change in time to expiry",
+      "Change in implied volatility",
+      "Change in interest rates",
+      "Change in dividend yield"
+    ],
+    "correct": 1,
+    "explanation": "Vega (ν) measures how much an option's price changes for a 1% change in implied volatility. Long options have positive vega — they benefit from rising volatility."
+  },
+  {
+    "id": "iq8",
+    "chapter": "ch3",
+    "difficulty": "hard",
+    "question": "In the Black-Scholes model, which input is NOT directly observable in the market?",
+    "options": [
+      "Current stock price",
+      "Risk-free interest rate",
+      "Implied (expected future) volatility",
+      "Strike price"
+    ],
+    "correct": 2,
+    "explanation": "While all other Black-Scholes inputs are directly observable, implied volatility must be derived by reverse-engineering the model using observed market option prices."
+  },
+  {
+    "id": "iq9",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "Value at Risk (VaR) at 95% confidence level over 1 day means:",
+    "options": [
+      "95% probability of losing exactly this amount",
+      "There is a 5% probability of losing more than this amount over 1 day",
+      "Maximum possible loss over 1 day",
+      "Expected loss on 5% of trading days"
+    ],
+    "correct": 1,
+    "explanation": "A 95% 1-day VaR of $X means there is a 5% chance of losing more than $X on any given trading day, based on historical data or a statistical model."
+  },
+  {
+    "id": "iq10",
+    "chapter": "ch4",
+    "difficulty": "hard",
+    "question": "Expected Shortfall (CVaR) improves on VaR because:",
+    "options": [
+      "It is simpler to calculate",
+      "It captures the average loss in the tail beyond the VaR threshold, addressing tail risk VaR ignores",
+      "It always gives a smaller risk estimate",
+      "It requires less historical data"
+    ],
+    "correct": 1,
+    "explanation": "Expected Shortfall (ES/CVaR) averages all losses beyond the VaR threshold, providing a better measure of tail risk. VaR says \"how bad can it be at 5%?\" while ES says \"how bad on average when it is that bad?\""
+  },
+  {
+    "id": "iq11",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "Basel III's Capital Conservation Buffer requires banks to hold:",
+    "options": [
+      "An additional 0.625% to 2.5% of risk-weighted assets in CET1 capital",
+      "Zero extra capital outside minimum requirements",
+      "Only Tier 2 capital as a buffer",
+      "5% of total assets in liquid form"
+    ],
+    "correct": 0,
+    "explanation": "Basel III requires a 2.5% Capital Conservation Buffer of CET1 above the 4.5% minimum CET1 ratio. Breaching the buffer restricts dividend payments and bonus distributions."
+  },
+  {
+    "id": "iq12",
+    "chapter": "ch5",
+    "difficulty": "medium",
+    "question": "Private equity's J-curve effect refers to:",
+    "options": [
+      "Strong early returns followed by declining performance",
+      "Initial negative returns due to fees and early investments, followed by positive returns as investments mature",
+      "The shape of PE fund NAV growth",
+      "Leverage increasing returns in a J shape"
+    ],
+    "correct": 1,
+    "explanation": "The J-curve reflects PE fund performance: early years show negative returns (fees, not yet realised gains), while later years show strong positive returns as portfolio companies mature and are exited."
+  },
+  {
+    "id": "iq13",
+    "chapter": "ch5",
+    "difficulty": "medium",
+    "question": "MOIC (Multiple on Invested Capital) of 2.5x means:",
+    "options": [
+      "Annual return of 2.5%",
+      "Total proceeds returned are 2.5 times the original investment amount",
+      "Risk-adjusted return of 2.5",
+      "IRR is 2.5%"
+    ],
+    "correct": 1,
+    "explanation": "MOIC = Total Value / Invested Capital. A MOIC of 2.5x means for every $1 invested, $2.50 was returned in total. It measures return magnitude but not timing (unlike IRR)."
+  },
+  {
+    "id": "iq14",
+    "chapter": "ch5",
+    "difficulty": "hard",
+    "question": "Alpha in portfolio management represents:",
+    "options": [
+      "Total portfolio return",
+      "Systematic (market) return",
+      "Return in excess of what is predicted by the portfolio's risk (beta), indicating manager skill",
+      "Risk-free rate of return"
+    ],
+    "correct": 2,
+    "explanation": "Alpha (α) = Portfolio Return − [Rf + β(Rm − Rf)]. Positive alpha indicates the manager added value beyond systematic risk exposure. It is the benchmark for active management skill."
+  },
+  {
+    "id": "iq15",
+    "chapter": "ch6",
+    "difficulty": "medium",
+    "question": "GDP growth rate is a useful economic indicator because:",
+    "options": [
+      "It predicts individual stock performance",
+      "It measures the overall growth of the economy, influencing corporate earnings, interest rates, and investment returns",
+      "It is the only inflation measure",
+      "It directly determines central bank interest rates"
+    ],
+    "correct": 1,
+    "explanation": "GDP growth signals expansion or contraction in economic activity, affecting corporate revenues, employment, monetary policy, and ultimately investment returns across asset classes."
+  },
+  {
+    "id": "iq16",
+    "chapter": "ch6",
+    "difficulty": "hard",
+    "question": "Inverted yield curve typically predicts:",
+    "options": [
+      "Strong equity returns",
+      "Economic recession within 6-18 months based on historical patterns",
+      "Higher central bank interest rates",
+      "Currency appreciation"
+    ],
+    "correct": 1,
+    "explanation": "An inverted yield curve (short rates > long rates) has historically preceded US recessions by 6-18 months, reflecting market expectations of future rate cuts due to economic weakness."
+  },
+  {
+    "id": "iq17",
+    "chapter": "ch7",
+    "difficulty": "medium",
+    "question": "Factor investing targets:",
+    "options": [
+      "Broad market exposure only",
+      "Specific return-driving characteristics (factors) like value, momentum, quality, and low volatility",
+      "Only large-cap stocks",
+      "Short-term trading opportunities"
+    ],
+    "correct": 1,
+    "explanation": "Factor investing (smart beta) systematically targets specific risk premia — value, size, momentum, quality, low volatility — that have historically delivered risk-adjusted outperformance."
+  },
+  {
+    "id": "iq18",
+    "chapter": "ch7",
+    "difficulty": "hard",
+    "question": "Information Ratio (IR) measures:",
+    "options": [
+      "Total portfolio return",
+      "Active return per unit of active risk (tracking error)",
+      "Sharpe ratio of active bets",
+      "Percentage of months with positive alpha"
+    ],
+    "correct": 1,
+    "explanation": "IR = Active Return / Tracking Error. It measures consistency of alpha generation relative to the active risk taken. Higher IR indicates a manager efficiently converts risk into return."
+  },
+  {
+    "id": "iq19",
+    "chapter": "ch1",
+    "difficulty": "medium",
+    "question": "In precedent transactions analysis, control premium reflects:",
+    "options": [
+      "Premium paid for company brand value",
+      "Additional amount acquirer pays above market price to gain corporate control",
+      "Regulatory approval costs",
+      "Due diligence expenses"
+    ],
+    "correct": 1,
+    "explanation": "Control premium is the excess paid over market price in M&A transactions, reflecting the value of controlling a company (synergies, strategic value). Typically 20-40% above market."
+  },
+  {
+    "id": "iq20",
+    "chapter": "ch2",
+    "difficulty": "medium",
+    "question": "Z-spread on a bond measures:",
+    "options": [
+      "Zero coupon bond yield",
+      "Constant spread added to every point on the risk-free zero curve to price the bond",
+      "Yield on zero-default-risk bonds",
+      "Spread to LIBOR only"
+    ],
+    "correct": 1,
+    "explanation": "The Z-spread (zero-volatility spread) is the constant spread added to the entire zero-coupon yield curve to match the bond's market price, capturing credit and liquidity premium."
+  },
+  {
+    "id": "iq21",
+    "chapter": "ch3",
+    "difficulty": "medium",
+    "question": "Gamma measures:",
+    "options": [
+      "Rate of change of the option price with respect to volatility",
+      "Rate of change of delta with respect to the underlying price",
+      "Rate of change of option price with respect to time",
+      "Rate of change of option price with respect to interest rates"
+    ],
+    "correct": 1,
+    "explanation": "Gamma (Γ) = ∂Δ/∂S — the convexity of the option price. It is highest for at-the-money options near expiry. Options traders \"gamma hedge\" to maintain a delta-neutral position."
+  },
+  {
+    "id": "iq22",
+    "chapter": "ch3",
+    "difficulty": "hard",
+    "question": "A volatility smile pattern (implied vol highest for deep ITM and OTM) suggests:",
+    "options": [
+      "Markets price all options using the same volatility",
+      "Fat tails in the underlying's return distribution — markets price extreme moves higher than Black-Scholes assumes",
+      "Volatility is always lowest for at-the-money options",
+      "Options market is inefficient"
+    ],
+    "correct": 1,
+    "explanation": "The volatility smile reflects the market's belief in fatter tails than the lognormal distribution assumes. OTM puts command higher implied vol due to demand for crash protection."
+  },
+  {
+    "id": "iq23",
+    "chapter": "ch4",
+    "difficulty": "hard",
+    "question": "Counterparty risk in derivatives refers to:",
+    "options": [
+      "Market risk from price movements",
+      "Risk that the counterparty will default on their contractual obligations before settlement",
+      "Risk of regulatory changes",
+      "Currency translation risk"
+    ],
+    "correct": 1,
+    "explanation": "Counterparty risk (credit risk) is the risk that a derivatives counterparty defaults before fulfilling their payment obligations. Central clearing and margin requirements mitigate this."
+  },
+  {
+    "id": "iq24",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "Operational risk under Basel III is defined as:",
+    "options": [
+      "Risk from market price movements",
+      "Risk of loss from inadequate processes, people, systems, or external events",
+      "Credit default risk",
+      "Liquidity funding risk"
+    ],
+    "correct": 1,
+    "explanation": "Operational risk covers losses from failures in internal processes, human error, system failures, fraud, or external events (natural disasters). It requires capital allocation under Basel III."
+  },
+  {
+    "id": "iq25",
+    "chapter": "ch5",
+    "difficulty": "hard",
+    "question": "Hedge fund lock-up periods serve to:",
+    "options": [
+      "Limit investor returns",
+      "Allow managers to invest in illiquid strategies without forced selling from redemptions",
+      "Reduce management fees",
+      "Comply with SEC regulations"
+    ],
+    "correct": 1,
+    "explanation": "Lock-up periods restrict investor redemptions for a specified time (typically 1-2 years), allowing managers to pursue illiquid strategies and avoid forced selling in market downturns."
+  },
+  {
+    "id": "iq26",
+    "chapter": "ch6",
+    "difficulty": "medium",
+    "question": "Quantitative Easing (QE) refers to:",
+    "options": [
+      "Government increasing taxes to reduce inflation",
+      "Central bank purchasing financial assets to inject money into the economy and lower long-term rates",
+      "Stricter bank lending standards",
+      "Exchange rate intervention"
+    ],
+    "correct": 1,
+    "explanation": "QE is unconventional monetary policy where central banks buy government bonds and other assets, increasing money supply and lowering long-term yields to stimulate economic activity."
+  },
+  {
+    "id": "iq27",
+    "chapter": "ch7",
+    "difficulty": "medium",
+    "question": "ESG integration in portfolio construction involves:",
+    "options": [
+      "Excluding all fossil fuel companies",
+      "Systematically incorporating environmental, social, and governance factors alongside financial analysis in investment decisions",
+      "Only investing in green bonds",
+      "Eliminating all stocks with poor carbon ratings"
+    ],
+    "correct": 1,
+    "explanation": "ESG integration goes beyond exclusion screens to systematically assess ESG factors as inputs to valuation and risk assessment, reflecting long-term sustainability and governance risks."
+  },
+  {
+    "id": "iq28",
+    "chapter": "ch7",
+    "difficulty": "hard",
+    "question": "Tracking error in portfolio management is:",
+    "options": [
+      "Measurement error in portfolio NAV calculation",
+      "Standard deviation of the return difference between a portfolio and its benchmark",
+      "Error in executing trades at target prices",
+      "Deviation from strategic asset allocation targets"
+    ],
+    "correct": 1,
+    "explanation": "Tracking error = σ(Rp − Rb). It measures active risk — how closely a portfolio follows its benchmark. Low TE for passive funds, higher for active managers with strong active views."
+  },
+  {
+    "id": "iq29",
+    "chapter": "ch1",
+    "difficulty": "hard",
+    "question": "Sum-of-the-parts (SOTP) valuation is most appropriate for:",
+    "options": [
+      "Simple single-business companies",
+      "Conglomerates with multiple distinct business segments that may warrant different valuation multiples",
+      "Start-ups with negative earnings",
+      "Short-term trading strategies"
+    ],
+    "correct": 1,
+    "explanation": "SOTP values each business segment independently using appropriate methodologies, then sums the results. It is essential for conglomerates where a single multiple may not capture diverse business characteristics."
+  },
+  {
+    "id": "iq30",
+    "chapter": "ch2",
+    "difficulty": "hard",
+    "question": "A Mortgage-Backed Security (MBS) differs from a standard bond in that it faces:",
+    "options": [
+      "Higher credit risk only",
+      "Prepayment risk — mortgagors may repay early when rates fall, forcing reinvestment at lower rates",
+      "No interest rate risk",
+      "Currency risk"
+    ],
+    "correct": 1,
+    "explanation": "MBS suffer from prepayment risk: when interest rates fall, homeowners refinance, returning principal early. This creates negative convexity — MBS prices don't rise as much as standard bonds when rates fall."
+  },
+  {
+    "id": "iq31",
+    "chapter": "ch3",
+    "difficulty": "medium",
+    "question": "Theta in options trading represents:",
+    "options": [
+      "Rate of return of the option position",
+      "The rate at which option value decays per unit of time passing",
+      "Option sensitivity to interest rate changes",
+      "Maximum loss on an option trade"
+    ],
+    "correct": 1,
+    "explanation": "Theta (Θ) is time decay — the rate at which an option loses value as expiration approaches, all else being equal. Options sellers benefit from theta (positive theta); buyers suffer from it."
+  },
+  {
+    "id": "iq32",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "Stress testing in risk management serves to:",
+    "options": [
+      "Measure average expected losses",
+      "Evaluate portfolio performance under extreme but plausible adverse scenarios beyond normal VaR",
+      "Calculate regulatory capital requirements only",
+      "Test technology system performance"
+    ],
+    "correct": 1,
+    "explanation": "Stress testing complements VaR by assessing portfolio impact under extreme scenarios (2008 GFC, 1987 Black Monday, 9/11). It identifies vulnerabilities not captured by normal distribution models."
+  },
+  {
+    "id": "iq33",
+    "chapter": "ch5",
+    "difficulty": "medium",
+    "question": "IRR (Internal Rate of Return) in private equity is:",
+    "options": [
+      "Annual dividend yield",
+      "Discount rate that makes the NPV of all cash flows equal to zero, measuring time-weighted return",
+      "Annual accounting return on capital",
+      "Risk-free rate equivalent"
+    ],
+    "correct": 1,
+    "explanation": "IRR is the discount rate that equates the present value of all future cash flows to the initial investment (NPV = 0). In PE, it accounts for timing of capital calls and distributions."
+  },
+  {
+    "id": "iq34",
+    "chapter": "ch6",
+    "difficulty": "hard",
+    "question": "The Taylor Rule guides central bank interest rate setting based on:",
+    "options": [
+      "Government debt levels",
+      "Deviation of inflation from target and output gap, suggesting optimal policy rate",
+      "Exchange rate management objectives",
+      "Commercial bank lending rates"
+    ],
+    "correct": 1,
+    "explanation": "Taylor Rule: Policy Rate = Neutral Rate + 1.5(Inflation Gap) + 0.5(Output Gap). It suggests how much to raise rates when inflation exceeds target or output exceeds potential."
+  },
+  {
+    "id": "iq35",
+    "chapter": "ch7",
+    "difficulty": "medium",
+    "question": "Smart beta strategies differ from traditional index investing because they:",
+    "options": [
+      "Track market-cap weighted indices",
+      "Weight securities by factors (value, quality, momentum) rather than market capitalisation",
+      "Actively manage daily stock selection",
+      "Guarantee outperformance"
+    ],
+    "correct": 1,
+    "explanation": "Smart beta strategies use alternative weighting methodologies (equal weight, factor-based, fundamental) to systematically capture risk premia beyond market beta at lower cost than active management."
+  },
+  {
+    "id": "iq36",
+    "chapter": "ch1",
+    "difficulty": "medium",
+    "question": "Free Cash Flow to the Firm (FCFF) is calculated as:",
+    "options": [
+      "Net income plus depreciation",
+      "EBIT(1-T) + D&A - CapEx - Change in Working Capital",
+      "Operating income minus taxes",
+      "Net income minus dividends"
+    ],
+    "correct": 1,
+    "explanation": "FCFF = EBIT × (1−Tax Rate) + D&A − CapEx − ΔNWC. It represents cash available to all capital providers (debt and equity holders) before any financing decisions."
+  },
+  {
+    "id": "iq37",
+    "chapter": "ch2",
+    "difficulty": "medium",
+    "question": "The OIS (Overnight Indexed Swap) rate is important because:",
+    "options": [
+      "It is the rate banks charge each other for mortgages",
+      "It reflects the market's expectation of the central bank's overnight rate and is used for discounting collateralised derivatives",
+      "It is the government bond yield",
+      "It is the minimum deposit rate"
+    ],
+    "correct": 1,
+    "explanation": "OIS rates reflect overnight central bank rate expectations and have replaced LIBOR for discounting fully collateralised derivatives (ESTR in Europe, SOFR in the US)."
+  },
+  {
+    "id": "iq38",
+    "chapter": "ch3",
+    "difficulty": "hard",
+    "question": "Delta hedging a short call position requires:",
+    "options": [
+      "Selling underlying shares",
+      "Buying the underlying asset in proportion to the option's delta to be market-neutral",
+      "Writing more calls",
+      "Buying put options"
+    ],
+    "correct": 1,
+    "explanation": "A short call has negative delta. To delta-hedge, you buy delta × underlying shares, creating a delta-neutral position. As the underlying moves, the hedge must be continuously rebalanced."
+  },
+  {
+    "id": "iq39",
+    "chapter": "ch4",
+    "difficulty": "hard",
+    "question": "Credit VaR differs from market VaR in that it:",
+    "options": [
+      "Measures the same thing but for banks only",
+      "Captures the distribution of credit loss (default events and rating migrations) rather than market price changes",
+      "Is always higher than market VaR",
+      "Is based on daily observations"
+    ],
+    "correct": 1,
+    "explanation": "Credit VaR models the distribution of credit losses from defaults and rating changes over a horizon (typically 1 year) using transition matrices, PD, LGD, and correlations."
+  },
+  {
+    "id": "iq40",
+    "chapter": "ch5",
+    "difficulty": "medium",
+    "question": "A global macro hedge fund strategy involves:",
+    "options": [
+      "Arbitraging differences within equity sectors",
+      "Taking long/short positions across asset classes based on macroeconomic themes and forecasts",
+      "Only investing in emerging market equities",
+      "Purely algorithmic high-frequency trading"
+    ],
+    "correct": 1,
+    "explanation": "Global macro funds take directional or relative value positions in currencies, rates, equities, and commodities based on macroeconomic analysis and forecasting of policy changes."
+  },
+  {
+    "id": "iq41",
+    "chapter": "ch6",
+    "difficulty": "medium",
+    "question": "Current account deficit means:",
+    "options": [
+      "Government spends more than it receives in taxes",
+      "Country imports more goods and services than it exports, borrowing from abroad to finance the difference",
+      "Banks have insufficient liquidity",
+      "Inflation is above target"
+    ],
+    "correct": 1,
+    "explanation": "A current account deficit means a country is importing more than it exports, requiring it to borrow from or attract investment from abroad. Persistent deficits can weaken the exchange rate."
+  },
+  {
+    "id": "iq42",
+    "chapter": "ch7",
+    "difficulty": "hard",
+    "question": "Mean-variance optimisation in portfolio construction maximises:",
+    "options": [
+      "Absolute return only",
+      "Expected return for a given level of variance (risk), producing the efficient frontier",
+      "Returns without any risk constraints",
+      "Portfolio size subject to return constraints"
+    ],
+    "correct": 1,
+    "explanation": "Mean-variance optimisation (Markowitz 1952) identifies portfolios that maximise expected return for a given risk level. The set of optimal portfolios traces the efficient frontier."
+  },
+  {
+    "id": "iq43",
+    "chapter": "ch2",
+    "difficulty": "hard",
+    "question": "Collateralised Debt Obligations (CDOs) were implicated in the 2008 crisis because:",
+    "options": [
+      "They invested only in equities",
+      "They repackaged correlated subprime mortgage exposure into tranches falsely rated as investment grade, amplifying systemic risk",
+      "They were too simple to understand",
+      "They were insufficiently leveraged"
+    ],
+    "correct": 1,
+    "explanation": "CDOs pooled and tranched subprime MBS, creating falsely AAA-rated securities through flawed correlation assumptions. When housing fell and correlations spiked, even senior tranches suffered massive losses."
+  },
+  {
+    "id": "iq44",
+    "chapter": "ch3",
+    "difficulty": "medium",
+    "question": "Rho measures an option's sensitivity to:",
+    "options": [
+      "Changes in underlying price",
+      "Changes in the risk-free interest rate",
+      "Changes in implied volatility",
+      "Changes in time to expiry"
+    ],
+    "correct": 1,
+    "explanation": "Rho (ρ) = ∂V/∂r — the option's price sensitivity to changes in the risk-free interest rate. Long-dated options are more sensitive to rate changes; calls have positive rho, puts have negative rho."
+  },
+  {
+    "id": "iq45",
+    "chapter": "ch4",
+    "difficulty": "medium",
+    "question": "Liquidity Coverage Ratio (LCR) under Basel III requires banks to:",
+    "options": [
+      "Maintain profitability above a certain threshold",
+      "Hold sufficient high-quality liquid assets (HQLA) to survive a 30-day stress scenario of cash outflows",
+      "Limit total loan-to-deposit ratios",
+      "Report real-time liquidity positions"
+    ],
+    "correct": 1,
+    "explanation": "LCR = HQLA / Net Cash Outflows over 30 days ≥ 100%. It ensures banks have enough liquid assets to survive a 30-day market stress scenario without central bank support."
+  },
+  {
+    "id": "iq46",
+    "chapter": "ch5",
+    "difficulty": "hard",
+    "question": "The Calmar ratio in alternative investments measures:",
+    "options": [
+      "Risk-adjusted return similar to Sharpe but using maximum drawdown as the risk denominator",
+      "Annual compound return divided by management fees",
+      "Total return over benchmark",
+      "Leverage ratio of the fund"
+    ],
+    "correct": 0,
+    "explanation": "Calmar Ratio = CAGR / Maximum Drawdown. It measures return per unit of maximum loss incurred, favoured in hedge fund evaluation as it captures downside experience rather than volatility."
+  },
+  {
+    "id": "iq47",
+    "chapter": "ch6",
+    "difficulty": "hard",
+    "question": "The Fisher Effect states:",
+    "options": [
+      "Equity returns always beat inflation",
+      "Nominal interest rates adjust one-for-one with expected inflation, keeping real rates stable",
+      "Currency depreciates when interest rates rise",
+      "GDP equals consumption plus investment"
+    ],
+    "correct": 1,
+    "explanation": "The Fisher Effect: Nominal Rate ≈ Real Rate + Expected Inflation. Investors demand higher nominal rates to compensate for inflation erosion of purchasing power, keeping real returns stable."
+  },
+  {
+    "id": "iq48",
+    "chapter": "ch7",
+    "difficulty": "hard",
+    "question": "Factor tilts in a portfolio context refer to:",
+    "options": [
+      "Overweighting specific sectors regardless of valuations",
+      "Systematic overweighting of securities with high exposure to target factors (e.g., value, quality) relative to benchmark",
+      "Active currency positioning",
+      "Concentration in single asset classes"
+    ],
+    "correct": 1,
+    "explanation": "Factor tilting systematically overweights securities scoring high on target factors (Fama-French: value, size, momentum) to harvest long-term risk premia while managing active risk."
+  },
+  {
+    "id": "iq49",
+    "chapter": "ch1",
+    "difficulty": "hard",
+    "question": "Sensitivity analysis in DCF valuation is used to:",
+    "options": [
+      "Calculate the exact true value of a company",
+      "Show how the estimated value changes as key assumptions (WACC, growth rate) vary, revealing valuation drivers",
+      "Validate accounting records",
+      "Determine competitor valuations"
+    ],
+    "correct": 1,
+    "explanation": "DCF sensitivity (data table) analysis shows how valuation changes across a range of WACC and terminal growth rate assumptions, revealing the most value-critical inputs and a valuation range."
+  },
+  {
+    "id": "iq50",
+    "chapter": "ch7",
+    "difficulty": "hard",
+    "question": "In portfolio construction, the information coefficient (IC) measures:",
+    "options": [
+      "Portfolio manager's communications quality",
+      "Correlation between manager's forecasts and actual outcomes, indicating predictive skill",
+      "Number of correct stock picks",
+      "Sharpe ratio versus peers"
+    ],
+    "correct": 1,
+    "explanation": "IC = correlation between predicted and actual returns. Grinold's Fundamental Law of Active Management: IR ≈ IC × √Breadth, linking forecasting skill and number of bets to information ratio."
+  }
+]
