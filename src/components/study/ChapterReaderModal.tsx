@@ -1,12 +1,16 @@
 'use client';
 
 import React, { useState } from 'react';
-import { X, Tag, BookOpen, CheckCircle2, Edit3 } from 'lucide-react';
+import { X, Tag, BookOpen, CheckCircle2, Edit3, ExternalLink } from 'lucide-react';
 import { useAppState } from '@/lib/context';
 import { Chapter, TopicId } from '@/types';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
+
+const PDF_FILES: Record<string, string> = {
+  entry:        '/materials/Learning_Resources_FKE_E.pdf',
+  intermediate: '/materials/Learning_Resources_FKE_I.pdf',
+};
 
 interface Props {
   chapter: Chapter;
@@ -22,6 +26,9 @@ export function ChapterReaderModal({ chapter, topicId, onClose }: Props) {
   const note = state.chapterNotes.find(n => n.chapterId === chapter.id && n.topicId === topicId);
   const [noteText, setNoteText] = useState(note?.content ?? '');
   const [editingNote, setEditingNote] = useState(false);
+
+  const pdfBase = PDF_FILES[topicId] ?? PDF_FILES.entry;
+  const pdfPageUrl = `${pdfBase}#page=${chapter.pageStart}`;
 
   function saveNote() {
     dispatch({
@@ -43,7 +50,7 @@ export function ChapterReaderModal({ chapter, topicId, onClose }: Props) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <div className="absolute inset-0 bg-black/50" onClick={onClose} />
-      <div className="relative z-10 w-full max-w-xl rounded-2xl bg-white shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div className="relative z-10 w-full max-w-3xl rounded-2xl bg-white shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
         {/* Header */}
         <div className="flex items-start justify-between p-5 border-b border-slate-100 gap-4">
           <div className="flex items-start gap-3 min-w-0">
@@ -57,9 +64,30 @@ export function ChapterReaderModal({ chapter, topicId, onClose }: Props) {
               </p>
             </div>
           </div>
-          <button onClick={onClose} className="flex h-7 w-7 items-center justify-center rounded-md hover:bg-slate-100 text-slate-400 shrink-0">
-            <X size={16} />
-          </button>
+          <div className="flex items-center gap-2 shrink-0">
+            <a
+              href={pdfBase}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 rounded-lg border border-sky-200 bg-sky-50 px-3 py-1.5 text-xs font-medium text-sky-700 hover:bg-sky-100 transition-colors"
+            >
+              <ExternalLink size={12} />
+              Open Full PDF
+            </a>
+            <button onClick={onClose} className="flex h-7 w-7 items-center justify-center rounded-md hover:bg-slate-100 text-slate-400">
+              <X size={16} />
+            </button>
+          </div>
+        </div>
+
+        {/* PDF Viewer */}
+        <div className="border-b border-slate-100 bg-slate-50">
+          <iframe
+            src={pdfPageUrl}
+            title={`${chapter.title} — PDF`}
+            className="w-full"
+            style={{ height: 500 }}
+          />
         </div>
 
         {/* Body */}
