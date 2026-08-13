@@ -150,6 +150,17 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [state, dispatch] = useReducer(reducer, loadState());
 
   useEffect(() => {
+    // Dev-only: ?_seed=base64JSON in URL pre-seeds state for screenshots/demos
+    if (typeof window !== 'undefined') {
+      const param = new URLSearchParams(window.location.search).get('_seed');
+      if (param) {
+        try {
+          const { topics: _ignored, ...patch } = JSON.parse(atob(param));
+          dispatch({ type: 'LOAD', state: { ...loadState(), ...patch } });
+          return;
+        } catch { /* ignore */ }
+      }
+    }
     const saved = loadState();
     dispatch({ type: 'LOAD', state: saved });
   }, []);
