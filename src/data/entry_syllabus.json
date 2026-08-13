@@ -1,149 +1,242 @@
 {
   "level": "entry",
-  "title": "Entry Level Financial Knowledge",
-  "totalPages": 120,
-  "estimatedHours": 40,
+  "title": "FKE Entry Level — Financial Knowledge Exam",
+  "totalPages": 76,
+  "estimatedHours": 38,
   "chapters": [
     {
       "id": "ch1",
-      "title": "Introduction to Financial Markets",
+      "title": "Macroeconomics",
       "topics": [
-        "Market Participants",
-        "Types of Markets",
-        "Market Microstructure",
-        "Role of Regulators"
+        "Business Cycle Phases (Expansion, Peak, Contraction, Trough)",
+        "Key Drivers of the U.S. Business Cycle",
+        "Common U.S. Economic Indicators (GDP, CPI, unemployment)",
+        "Federal Reserve Monetary Policy Tools",
+        "Fiscal Policy — Expansionary vs. Contractionary",
+        "Asset Performance Across Economic Cycles (Stocks vs. Bonds)"
       ],
       "pageStart": 1,
-      "pageEnd": 18,
+      "pageEnd": 14,
       "estimatedMinutes": 90,
       "keyTerms": [
-        "Liquidity",
-        "Market Maker",
-        "Bid-Ask Spread",
-        "Exchange",
-        "OTC Market"
+        "Business Cycle",
+        "Real GDP",
+        "Federal Funds Rate",
+        "Quantitative Easing",
+        "Fiscal Stimulus",
+        "Inflation",
+        "Yield Curve",
+        "NBER"
       ]
     },
     {
       "id": "ch2",
-      "title": "Equity Securities",
+      "title": "Stocks",
       "topics": [
-        "Common vs Preferred Stock",
-        "IPO Process",
-        "Stock Valuation Basics",
-        "Dividends & Corporate Actions"
+        "Common Stock vs. Preferred Stock",
+        "American Depositary Receipts (ADRs)",
+        "Dividends — Types and Dividend Yield",
+        "Stock Splits and Reverse Splits",
+        "Stock Buybacks and EPS Impact",
+        "Share Price and Market Capitalisation",
+        "Key Stock Metrics: P/E, P/B, EPS, ROE, Dividend Yield"
       ],
-      "pageStart": 19,
-      "pageEnd": 34,
+      "pageStart": 14,
+      "pageEnd": 25,
       "estimatedMinutes": 80,
       "keyTerms": [
         "P/E Ratio",
         "Earnings Per Share",
-        "Book Value",
+        "Market Capitalisation",
         "Dividend Yield",
-        "Market Capitalisation"
+        "ADR",
+        "Stock Split",
+        "Buyback",
+        "ROE"
       ]
     },
     {
       "id": "ch3",
-      "title": "Fixed Income Securities",
+      "title": "Exchange-Traded Funds (ETFs)",
       "topics": [
-        "Bond Fundamentals",
-        "Yield & Price Relationship",
-        "Duration & Convexity",
-        "Credit Ratings"
+        "What Is an ETF — Pooled Investment Structure",
+        "ETF Creation/Redemption Mechanism",
+        "Passive vs. Active ETFs",
+        "Types of ETFs (Equity, Bond, Sector, Thematic)",
+        "Leveraged and Inverse ETFs — Mechanics and Risks",
+        "Volatility Decay in Leveraged ETFs",
+        "Popular Bond ETFs (TLT, AGG)"
       ],
-      "pageStart": 35,
-      "pageEnd": 52,
-      "estimatedMinutes": 100,
+      "pageStart": 25,
+      "pageEnd": 36,
+      "estimatedMinutes": 75,
       "keyTerms": [
-        "Coupon Rate",
-        "Yield to Maturity",
-        "Duration",
-        "Credit Spread",
-        "Par Value"
+        "ETF",
+        "Authorised Participant",
+        "NAV",
+        "Leveraged ETF",
+        "Inverse ETF",
+        "Volatility Decay",
+        "SPDR S&P 500 (SPY)",
+        "Smart Beta"
       ]
     },
     {
       "id": "ch4",
-      "title": "Derivatives Fundamentals",
+      "title": "Options",
       "topics": [
-        "Options Basics",
-        "Futures & Forwards",
-        "Swaps Overview",
-        "Hedging Strategies"
+        "Call Options and Put Options — Rights and Obligations",
+        "Option Premium, Strike Price, Expiry",
+        "Moneyness: In-the-Money, At-the-Money, Out-of-the-Money",
+        "Option Payoff Diagrams — Long Call, Long Put",
+        "Intrinsic Value vs. Time Value",
+        "Introduction to Black-Scholes Pricing Model",
+        "American vs. European Options"
       ],
-      "pageStart": 53,
-      "pageEnd": 68,
-      "estimatedMinutes": 90,
+      "pageStart": 36,
+      "pageEnd": 46,
+      "estimatedMinutes": 85,
       "keyTerms": [
         "Call Option",
         "Put Option",
         "Strike Price",
+        "Option Premium",
         "Intrinsic Value",
-        "Notional Value"
+        "Time Value",
+        "Black-Scholes",
+        "Moneyness"
       ]
     },
     {
       "id": "ch5",
-      "title": "Portfolio Management Basics",
+      "title": "Asset Management Industry",
       "topics": [
-        "Asset Allocation",
-        "Diversification",
-        "Risk & Return",
-        "Investment Objectives"
+        "Overview of the Asset Management Industry",
+        "Active vs. Passive Management",
+        "Fund Structures: Mutual Funds, ETFs, Private Funds",
+        "Alternative Asset Managers",
+        "Industry Trends: ESG, Robo-Advisors, Technology",
+        "Index Investing — Price Return vs. Total Return",
+        "Price-Weighted vs. Market-Cap Weighted Indices"
       ],
-      "pageStart": 69,
-      "pageEnd": 84,
-      "estimatedMinutes": 80,
+      "pageStart": 46,
+      "pageEnd": 54,
+      "estimatedMinutes": 70,
       "keyTerms": [
-        "Systematic Risk",
-        "Unsystematic Risk",
-        "Sharpe Ratio",
-        "Beta",
-        "Correlation"
+        "Active Management",
+        "Passive Management",
+        "Mutual Fund",
+        "Index Fund",
+        "ESG",
+        "Robo-Advisor",
+        "AUM",
+        "Price Return",
+        "Total Return"
       ]
     },
     {
       "id": "ch6",
-      "title": "Financial Analysis & Accounting",
+      "title": "Bonds",
       "topics": [
-        "Balance Sheet",
-        "Income Statement",
-        "Cash Flow Statement",
-        "Financial Ratios"
+        "Bond Basics — Coupon, Face Value, Maturity",
+        "Yield to Maturity (YTM) and Price-Yield Relationship",
+        "Bond Price Calculation",
+        "Duration and Interest Rate Sensitivity",
+        "Bond ETFs — TLT, AGG, SHY",
+        "Credit Quality and Bond Types (Government, Corporate)"
       ],
-      "pageStart": 85,
-      "pageEnd": 102,
-      "estimatedMinutes": 95,
+      "pageStart": 54,
+      "pageEnd": 57,
+      "estimatedMinutes": 60,
       "keyTerms": [
-        "EBITDA",
-        "Net Profit Margin",
-        "Current Ratio",
-        "Return on Equity",
-        "Working Capital"
+        "Coupon Rate",
+        "Yield to Maturity",
+        "Duration",
+        "Face Value",
+        "Credit Rating",
+        "Bond ETF",
+        "TLT",
+        "Inverse Price-Yield"
       ]
     },
     {
       "id": "ch7",
-      "title": "Regulatory Framework & Compliance",
+      "title": "Financial Statements",
       "topics": [
-        "Key Regulations",
-        "KYC & AML",
-        "Market Conduct Rules",
-        "Fiduciary Duty"
+        "Purpose of Financial Statements",
+        "Income Statement — Revenue, Operating Income, Net Income",
+        "Balance Sheet — Assets, Liabilities, Equity",
+        "Cash Flow Statement — Operating, Investing, Financing",
+        "Key Financial Ratios: P/E, P/B, P/S, ROE, Current Ratio",
+        "Reading Financial Statements on the MooMoo App"
       ],
-      "pageStart": 103,
-      "pageEnd": 120,
-      "estimatedMinutes": 85,
+      "pageStart": 57,
+      "pageEnd": 66,
+      "estimatedMinutes": 95,
       "keyTerms": [
-        "MAS Guidelines",
+        "Income Statement",
+        "Balance Sheet",
+        "Cash Flow Statement",
+        "Net Income",
+        "EPS",
+        "P/E Ratio",
+        "P/B Ratio",
+        "Current Ratio",
+        "ROE"
+      ]
+    },
+    {
+      "id": "ch8",
+      "title": "Sell-Side Research Reports",
+      "topics": [
+        "Purpose of Sell-Side Research",
+        "Anatomy of a Research Report — Sections and Key Data",
+        "Analyst Ratings: Buy, Hold, Sell, Outperform, Underperform",
+        "Price Targets and Valuation Methodology",
+        "How to Use Research Reports as a Financial Professional",
+        "Limitations of Analyst Recommendations"
+      ],
+      "pageStart": 66,
+      "pageEnd": 71,
+      "estimatedMinutes": 55,
+      "keyTerms": [
+        "Sell-Side",
+        "Research Report",
+        "Price Target",
+        "Analyst Rating",
+        "Consensus",
+        "Investment Thesis",
+        "Valuation Multiple"
+      ]
+    },
+    {
+      "id": "ch9",
+      "title": "Financial Ethics & Regulatory Framework",
+      "topics": [
+        "Self-Regulatory Organisations (SROs) — FINRA, SEC",
+        "FINRA Rules and Registration Requirements",
+        "Suitability and Know Your Customer (KYC)",
+        "Prohibition on Insider Trading",
+        "Market Manipulation and Prohibited Practices",
+        "Ethical Duties — Fiduciary and Suitability Standards",
+        "AML and Customer Due Diligence"
+      ],
+      "pageStart": 71,
+      "pageEnd": 76,
+      "estimatedMinutes": 50,
+      "keyTerms": [
+        "FINRA",
+        "SEC",
+        "SRO",
         "Suitability",
-        "Disclosure Requirements",
+        "KYC",
         "Insider Trading",
-        "Best Execution"
+        "Fiduciary Duty",
+        "AML",
+        "Market Manipulation"
       ]
     }
   ],
-  "extractedFromPDF": false
+  "extractedFromPDF": true,
+  "pdfPageCount": 76
 }

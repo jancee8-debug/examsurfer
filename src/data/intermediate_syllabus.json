@@ -1,149 +1,89 @@
 {
   "level": "intermediate",
-  "title": "Intermediate Level Financial Knowledge",
-  "totalPages": 160,
-  "estimatedHours": 56,
+  "title": "FKE Intermediate Level — Fundamental Analysis",
+  "totalPages": 46,
+  "estimatedHours": 24,
   "chapters": [
     {
       "id": "ch1",
-      "title": "Advanced Equity Analysis",
+      "title": "Part I — Business Analysis (Steps 1–7)",
       "topics": [
-        "DCF Valuation",
-        "Comparable Company Analysis",
-        "Precedent Transactions",
-        "Sum-of-Parts Valuation"
+        "Step 1: The 10-Minute Financial Scan (Scale, Profitability, Cash Flow, Balance Sheet)",
+        "Step 2: Judging Revenue Quality (Organic vs. Inorganic Growth, CAGR)",
+        "Step 3: Judging Profitability (Gross/EBIT/Net Margins, DuPont Analysis)",
+        "Step 4: Judging Financial Health (Leverage Ratios — Debt/EBITDA, Interest Coverage)",
+        "Step 5: Judging Cash Flow Quality (OCF vs. Net Income, Free Cash Flow, CapEx)",
+        "Step 6: Spotting Financial Red Flags (GAAP vs. Non-GAAP, One-Time Items)",
+        "Step 7: Forming the Business Verdict (One-Paragraph Business Summary)"
       ],
       "pageStart": 1,
-      "pageEnd": 22,
-      "estimatedMinutes": 120,
+      "pageEnd": 28,
+      "estimatedMinutes": 150,
       "keyTerms": [
-        "WACC",
-        "Terminal Value",
-        "Enterprise Value",
-        "EV/EBITDA",
-        "Free Cash Flow"
+        "Revenue CAGR",
+        "EBIT Margin",
+        "Net Margin",
+        "DuPont ROE",
+        "Debt/EBITDA",
+        "Interest Coverage",
+        "Free Cash Flow",
+        "CapEx",
+        "Non-GAAP Adjustments",
+        "Organic Growth"
       ]
     },
     {
       "id": "ch2",
-      "title": "Fixed Income Advanced Topics",
+      "title": "Part II — Valuation Analysis (Steps 8–12)",
       "topics": [
-        "Yield Curve Analysis",
-        "Interest Rate Risk Management",
-        "Structured Products",
-        "Securitisation"
+        "Step 8: Choosing a Valuation Method (P/E, EV/EBITDA, P/S, DCF)",
+        "Step 9: Relative Valuation — Comparable Companies Analysis",
+        "Step 10: DCF Valuation — Building a Simplified Model (WACC, Terminal Value)",
+        "Step 11: Analyst Consensus — How to Read and Use Price Targets",
+        "Step 12: Forming the Valuation Verdict (One-Paragraph Valuation Summary)",
+        "Integrating Business Verdict + Valuation Verdict"
       ],
-      "pageStart": 23,
-      "pageEnd": 44,
+      "pageStart": 28,
+      "pageEnd": 42,
       "estimatedMinutes": 130,
       "keyTerms": [
-        "Duration Matching",
-        "Immunisation",
-        "MBS",
-        "CDO",
-        "Z-Spread"
+        "P/E Multiple",
+        "EV/EBITDA",
+        "P/S Ratio",
+        "DCF",
+        "WACC",
+        "Terminal Value",
+        "Analyst Price Target",
+        "Valuation Range",
+        "Margin of Safety",
+        "Comparable Companies"
       ]
     },
     {
       "id": "ch3",
-      "title": "Options Strategies & Pricing",
+      "title": "Customer Scenarios — Applied Analysis",
       "topics": [
-        "Black-Scholes Model",
-        "Greeks",
-        "Volatility Strategies",
-        "Exotic Options"
+        "Scenario 1: Low P/E — Is It Always a Bargain? (Multiple Compression)",
+        "Scenario 2: High ROE — Is It Always Safe? (DuPont Driver Mix)",
+        "Scenario 3: Net Income Up but Stock Down (Expectations vs. Results)",
+        "Scenario 4: Analyst Target $600 — When to Sell? (Limits of Price Targets)",
+        "Scenario 5: Low Dividend Yield — Is It a Bad Income Stock? (Total Return)",
+        "Scenario 6: GAAP vs. Non-GAAP — Which Number Is Real?"
       ],
-      "pageStart": 45,
-      "pageEnd": 68,
-      "estimatedMinutes": 140,
+      "pageStart": 42,
+      "pageEnd": 46,
+      "estimatedMinutes": 60,
       "keyTerms": [
-        "Delta",
-        "Gamma",
-        "Vega",
-        "Theta",
-        "Implied Volatility"
-      ]
-    },
-    {
-      "id": "ch4",
-      "title": "Risk Management",
-      "topics": [
-        "VaR Models",
-        "Stress Testing",
-        "Scenario Analysis",
-        "Operational Risk"
-      ],
-      "pageStart": 69,
-      "pageEnd": 90,
-      "estimatedMinutes": 120,
-      "keyTerms": [
-        "Value at Risk",
-        "Expected Shortfall",
-        "Basel III",
-        "Counterparty Risk",
-        "Credit VaR"
-      ]
-    },
-    {
-      "id": "ch5",
-      "title": "Alternative Investments",
-      "topics": [
-        "Private Equity",
-        "Hedge Funds",
-        "Real Assets",
-        "Infrastructure Investments"
-      ],
-      "pageStart": 91,
-      "pageEnd": 112,
-      "estimatedMinutes": 115,
-      "keyTerms": [
-        "IRR",
-        "MOIC",
-        "J-Curve",
-        "Lock-up Period",
-        "Alpha"
-      ]
-    },
-    {
-      "id": "ch6",
-      "title": "Macroeconomics & Market Analysis",
-      "topics": [
-        "Economic Indicators",
-        "Monetary Policy",
-        "Fiscal Policy",
-        "Global Market Dynamics"
-      ],
-      "pageStart": 113,
-      "pageEnd": 136,
-      "estimatedMinutes": 120,
-      "keyTerms": [
-        "GDP Growth",
-        "Inflation",
-        "Interest Rate Cycles",
-        "Currency Risk",
-        "Current Account"
-      ]
-    },
-    {
-      "id": "ch7",
-      "title": "Advanced Portfolio Construction",
-      "topics": [
-        "Factor Investing",
-        "Smart Beta",
-        "ESG Integration",
-        "Portfolio Optimisation"
-      ],
-      "pageStart": 137,
-      "pageEnd": 160,
-      "estimatedMinutes": 130,
-      "keyTerms": [
-        "Factor Exposure",
-        "Information Ratio",
-        "Tracking Error",
-        "ESG Score",
-        "Mean-Variance"
+        "Multiple Compression",
+        "Earnings Expectations",
+        "Buyback Yield",
+        "Total Shareholder Return",
+        "Non-GAAP",
+        "Sell Decision Framework",
+        "Analyst Rating"
       ]
     }
   ],
-  "extractedFromPDF": false
+  "extractedFromPDF": true,
+  "pdfPageCount": 46
 }
