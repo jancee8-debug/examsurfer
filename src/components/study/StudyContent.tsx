@@ -8,13 +8,19 @@ import { Progress } from '@/components/ui/progress';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
-import { ChapterReaderModal } from './ChapterReaderModal';
+import dynamic from 'next/dynamic';
+
+const ChapterReader = dynamic(
+  () => import('@/components/reader/ChapterReader').then(m => m.ChapterReader),
+  { ssr: false, loading: () => null }
+);
 
 interface Props { syllabus: Syllabus }
 
-function ChapterCard({ chapter, topicId, completed, onToggle }: {
+function ChapterCard({ chapter, topicId, syllabus, completed, onToggle }: {
   chapter: Chapter;
   topicId: string;
+  syllabus: Syllabus;
   completed: boolean;
   onToggle: () => void;
 }) {
@@ -102,9 +108,10 @@ function ChapterCard({ chapter, topicId, completed, onToggle }: {
       </Card>
 
       {showReader && (
-        <ChapterReaderModal
+        <ChapterReader
           chapter={chapter}
           topicId={topicId}
+          syllabus={syllabus}
           onClose={() => setShowReader(false)}
         />
       )}
@@ -174,6 +181,7 @@ export function StudyContent({ syllabus }: Props) {
               key={chapter.id}
               chapter={chapter}
               topicId={activeLevel}
+              syllabus={syllabus}
               completed={completedIds.has(chapter.id)}
               onToggle={() => dispatch({ type: 'TOGGLE_CHAPTER', level: activeLevel, chapterId: chapter.id })}
             />
